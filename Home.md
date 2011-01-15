@@ -1,0 +1,1 @@
+Welcome to the wp-posts-to-posts wiki!
