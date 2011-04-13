@@ -1,3 +1,5 @@
+Welcome to the Posts 2 Posts plugin wiki! Let's get started.
+
 ## Registering a connection type
 
 The first thing you'll want to do, is register a connection type between posts. This will add a nice connection box to the post editing screen:
