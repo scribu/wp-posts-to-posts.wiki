@@ -25,7 +25,7 @@ Ok, now you can input additional connection information, but how do you access i
 
 ### Accessing connection information
 
-To display connection information, you first have to find the connection id.
+To display connection information, you use the connection id, which is stored on the `$post` variable, as the `p2p_id` property:
 
 ```php
 <?php
@@ -53,8 +53,6 @@ echo '</ul>';
 
 wp_reset_postdata();
 ```
-
-The connection id is stored on the `$post` variable, as the `p2p_id` property.
 
 You might notice that p2p_get_meta() looks very similar to the [[http://codex.wordpress.org/Function_Reference/get_post_meta]] function. The only difference is that, instead of a post id, you're using a connection id.
 
