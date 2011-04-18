@@ -17,9 +17,11 @@ In your theme's `functions.php` file, add:
 	}
 	add_action( 'init', 'my_connection_types', 100 );
 
+Go to the admin area and create a few connections.
+
 ### Displaying connected posts
 
-After creating a few connections, you will probably want to display them somewhere.
+Now, you will probably want to display these connections somewhere.
 
 The following code lists the posts associated to the current page. Add it to your theme's `page.php` file:
 
@@ -29,6 +31,28 @@ The following code lists the posts associated to the current page. Add it to you
 	) );
 
 	echo '<p>Related posts:</p>';
+	echo '<ul>';
+	while( $connected->have_posts() ) : $connected->the_post();
+		echo '<li>';
+		the_title();
+		echo '</li>';
+	endwhile;
+	echo '</ul>';
+
+	wp_reset_postdata();
+
+### Displaying connected pages
+
+We can also do the opposite: on a single post, display connected pages.
+
+Add the following code to your theme's `single.php` file:
+
+	$connected = new WP_Query( array(
+		'post_type' => 'page',
+		'connected_to' => get_queried_object_id()
+	) );
+
+	echo '<p>Related pages:</p>';
 	echo '<ul>';
 	while( $connected->have_posts() ) : $connected->the_post();
 		echo '<li>';
