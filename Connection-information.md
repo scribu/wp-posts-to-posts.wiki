@@ -25,7 +25,7 @@ Ok, now you can input additional connection information, but how do you access i
 
 ### Accessing connection information
 
-To display connection information, you use the connection id, which is stored on the `$post` variable, as the `p2p_id` property:
+To display connection information, you use the connection id, which can be found in the `$post` variable as the `p2p_id` property:
 
 ```php
 <?php
