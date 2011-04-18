@@ -19,7 +19,7 @@ p2p_register_connection_type( array(
 ) );
 ```
 
-Each key in the 'fields' array represents a connection field, while it's associated value is the title for that field.
+Each key in the 'fields' array represents a connection field, while it's associated value is the title for that field. They will show up as additional columns in the connection box in the admin.
 
 Ok, now you can input additional connection information, but how do you access it afterwards?
 
