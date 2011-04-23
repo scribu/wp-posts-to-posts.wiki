@@ -27,7 +27,7 @@ Go to the admin area and create a few connections.
 
 Now, you will probably want to display these connections somewhere.
 
-Add the following code to your theme's `single.php` file:
+The next lines of code display a list of pages that are connected *from* the current post. Add them to your theme's `single.php` file:
 
 ```php
 <?php
@@ -51,7 +51,7 @@ wp_reset_postdata();
 
 ### Displaying connected pages
 
-We can also do the opposite: display posts that connect `to` the current page. The following code goes in your theme's `page.php` file:
+We can also do the opposite: display posts that connect *to* the current page. The following code goes in your theme's `page.php` file:
 
 ```php
 <?php
