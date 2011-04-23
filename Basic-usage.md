@@ -18,6 +18,7 @@ function my_connection_types() {
 	) );
 }
 add_action( 'init', 'my_connection_types', 100 );
+?>
 ```
 
 Go to the admin area and create a few connections.
@@ -32,7 +33,7 @@ The following code lists the posts associated to the current page. Add it to you
 <?php
 $connected = new WP_Query( array(
 	'post_type' => 'post',
-	'connected_from' => get_queried_object_id()
+	'connected_to' => get_queried_object_id()
 ) );
 
 echo '<p>Related posts:</p>';
@@ -45,6 +46,7 @@ endwhile;
 echo '</ul>';
 
 wp_reset_postdata();
+?>
 ```
 
 ### Displaying connected pages
@@ -57,7 +59,7 @@ Add the following code to your theme's `single.php` file:
 <?php
 $connected = new WP_Query( array(
 	'post_type' => 'page',
-	'connected_to' => get_queried_object_id()
+	'connected_from' => get_queried_object_id()
 ) );
 
 echo '<p>Related pages:</p>';
@@ -70,4 +72,5 @@ endwhile;
 echo '</ul>';
 
 wp_reset_postdata();
+?>
 ```
