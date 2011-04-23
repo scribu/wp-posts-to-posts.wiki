@@ -23,20 +23,20 @@ add_action( 'init', 'my_connection_types', 100 );
 
 Go to the admin area and create a few connections.
 
-### Displaying connected posts
+### Displaying connected pages
 
 Now, you will probably want to display these connections somewhere.
 
-The following code lists the posts associated to the current page. Add it to your theme's `page.php` file:
+Add the following code to your theme's `single.php` file:
 
 ```php
 <?php
 $connected = new WP_Query( array(
-	'post_type' => 'post',
-	'connected_to' => get_queried_object_id()
+	'post_type' => 'page',
+	'connected_from' => get_queried_object_id()
 ) );
 
-echo '<p>Related posts:</p>';
+echo '<p>Related pages:</p>';
 echo '<ul>';
 while( $connected->have_posts() ) : $connected->the_post();
 	echo '<li>';
@@ -51,18 +51,16 @@ wp_reset_postdata();
 
 ### Displaying connected pages
 
-We can also do the opposite: on a single post, display connected pages.
-
-Add the following code to your theme's `single.php` file:
+We can also do the opposite: display posts that connect `to` the current page. The following code goes in your theme's `page.php` file:
 
 ```php
 <?php
 $connected = new WP_Query( array(
-	'post_type' => 'page',
-	'connected_from' => get_queried_object_id()
+	'post_type' => 'post',
+	'connected_to' => get_queried_object_id()
 ) );
 
-echo '<p>Related pages:</p>';
+echo '<p>Related posts:</p>';
 echo '<ul>';
 while( $connected->have_posts() ) : $connected->the_post();
 	echo '<li>';
