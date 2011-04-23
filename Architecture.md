@@ -1,8 +1,6 @@
 The plugin architecture went through several iterations.
 
-Version 0.1 simply used custom fields to store connections.
-
-This turned out to be slow, because the `wp_postmeta.meta_value` column is defined as `longtext`, with no index.
+Version 0.1 simply used custom fields to store connections. This turned out to be slow, because the `wp_postmeta.meta_value` column is defined as `longtext`, with no index.
 
 Version 0.3 switched to using a hidden taxonomy. This worked reasonably well, even though the queries were pretty strange.
 
