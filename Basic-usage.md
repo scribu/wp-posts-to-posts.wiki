@@ -27,7 +27,7 @@ Go to the admin area and create a few connections.
 
 Now, you will probably want to display these connections somewhere.
 
-The next lines of code display a list of pages that are connected *from* the current post. Add them to your theme's `single.php` file:
+The next block of code will display a list of pages that are connected *from* the current post. Add it to your theme's `single.php` file:
 
 ```php
 <?php
