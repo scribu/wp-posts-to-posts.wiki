@@ -49,7 +49,7 @@ wp_reset_postdata();
 ?>
 ```
 
-### Displaying connected pages
+### Displaying connected posts
 
 We can also do the opposite: display posts that connect *to* the current page. The following code goes in your theme's `page.php` file:
 
