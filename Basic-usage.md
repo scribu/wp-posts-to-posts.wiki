@@ -1,4 +1,4 @@
-In the following tutorial we will be creating connections between posts and pages.
+In the following tutorial we will be creating connections between posts and pages and then displaying them in various ways.
 
 ### Registering a connection type
 
