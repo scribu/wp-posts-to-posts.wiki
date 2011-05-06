@@ -8,3 +8,4 @@ Tutorials:
 Reference:
 
 * [[Architecture]]
+* [[Similar plugins]]
