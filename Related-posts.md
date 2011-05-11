@@ -1,6 +1,6 @@
 Continuing from the [[Basic usage]] tutorial, let's say that when viewing a single post, you don't want to show the connected page, but other posts connected to the same page. 
 
-First, you will have to create a function in your functions.php theme file:
+First, you will have to create a function in your `functions.php` theme file:
 
 ```php
 <?php
