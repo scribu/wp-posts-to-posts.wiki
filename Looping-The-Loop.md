@@ -35,7 +35,7 @@ Now, all that's left is to display the connected pages within The Loop:
 		</ul>
 	<?php } ?>
 
-	... rest of code in The Loop
+	... rest of code in The Loop ...
 
 <?php endwhile; ?>
 ```
