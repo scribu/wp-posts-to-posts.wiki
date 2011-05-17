@@ -4,6 +4,7 @@ Tutorials:
 
 * [[Basic usage]]
 * [[Related posts]]
+* [[Looping The Loop]]
 * [[Connection information]]
 
 Reference:
