@@ -31,6 +31,7 @@ The next block of code will display a list of pages that are connected *from* th
 
 ```php
 <?php
+
 // Find connected pages
 $connected = new WP_Query( array(
 	'post_type' => 'page',
@@ -57,6 +58,7 @@ wp_reset_postdata();
 We can also do the opposite: display posts that connect *to* the current page. The following code goes in your theme's `page.php` file:
 
 ```php
+
 <?php
 // Find connected posts
 $connected = new WP_Query( array(
