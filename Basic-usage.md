@@ -58,8 +58,8 @@ wp_reset_postdata();
 We can also do the opposite: display posts that connect *to* the current page. The following code goes in your theme's `page.php` file:
 
 ```php
-
 <?php
+
 // Find connected posts
 $connected = new WP_Query( array(
 	'post_type' => 'post',
