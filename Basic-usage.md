@@ -31,11 +31,13 @@ The next block of code will display a list of pages that are connected *from* th
 
 ```php
 <?php
+// Find connected pages
 $connected = new WP_Query( array(
 	'post_type' => 'page',
 	'connected_from' => get_queried_object_id()
 ) );
 
+// Display connected pages
 echo '<p>Related pages:</p>';
 echo '<ul>';
 while( $connected->have_posts() ) : $connected->the_post();
@@ -45,6 +47,7 @@ while( $connected->have_posts() ) : $connected->the_post();
 endwhile;
 echo '</ul>';
 
+// Prevent weirdness
 wp_reset_postdata();
 ?>
 ```
@@ -55,11 +58,13 @@ We can also do the opposite: display posts that connect *to* the current page. T
 
 ```php
 <?php
+// Find connected posts
 $connected = new WP_Query( array(
 	'post_type' => 'post',
 	'connected_to' => get_queried_object_id()
 ) );
 
+// Display connected posts
 echo '<p>Related posts:</p>';
 echo '<ul>';
 while( $connected->have_posts() ) : $connected->the_post();
@@ -69,6 +74,7 @@ while( $connected->have_posts() ) : $connected->the_post();
 endwhile;
 echo '</ul>';
 
+// Prevent weirdness
 wp_reset_postdata();
 ?>
 ```
