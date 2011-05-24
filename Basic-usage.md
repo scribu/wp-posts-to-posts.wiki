@@ -41,7 +41,7 @@ $connected = new WP_Query( array(
 // Display connected pages
 echo '<p>Related pages:</p>';
 echo '<ul>';
-while( $connected->have_posts() ) : $connected->the_post();
+while ( $connected->have_posts() ) : $connected->the_post();
 	echo '<li>';
 	the_title();
 	echo '</li>';
@@ -69,7 +69,7 @@ $connected = new WP_Query( array(
 // Display connected posts
 echo '<p>Related posts:</p>';
 echo '<ul>';
-while( $connected->have_posts() ) : $connected->the_post();
+while ( $connected->have_posts() ) : $connected->the_post();
 	echo '<li>';
 	the_title();
 	echo '</li>';
