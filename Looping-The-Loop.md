@@ -1,3 +1,5 @@
+**Note: The following tutorial is for version 0.8 or newer**
+
 Continuing from the [[Basic usage]] tutorial, let's say that you want to display the connected pages, not just for a single post, but for all posts in an archive.
 
 ### The slow way
