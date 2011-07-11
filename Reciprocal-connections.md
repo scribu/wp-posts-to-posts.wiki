@@ -12,7 +12,7 @@ When [[registering a connection type|Basic usage]], you can set the 'reciprocal'
 
 Now you will see the connection box whenever you edit a post or a page and you can create a connection from either place and it will show up in both.
 
-_Important_: Connections are created in a single direction, from _post_ &rarr; _page_.
+_Important_: Connections are stored in a single direction, from _post_ &rarr; _page_.
 
 ### The `'connected'` query var
 
