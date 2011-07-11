@@ -12,7 +12,7 @@ When [[registering a connection type|Basic usage]], you can set the 'reciprocal'
 
 Now you will see the connection box whenever you edit a post or a page and you can create a connection from either place and it will show up in both.
 
-Important: Connections are created in a single direction, from post &rarr; page.
+_Important_: Connections are created in a single direction, from _post_ &rarr; _page_.
 
 ### The `'connected'` query var
 
@@ -35,4 +35,4 @@ $connected = new WP_Query( array(
 ) );
 ```
 
-This will return `current_post` &rarr; `other_post` connections, as well as `other_post` &rarr; `current_post`.
+This will return _current_post_ &rarr; _other_post_ connections, as well as _other_post_ &rarr; _current_post_.
