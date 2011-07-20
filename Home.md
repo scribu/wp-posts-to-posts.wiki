@@ -11,4 +11,5 @@ Tutorials:
 Reference:
 
 * [[Architecture]]
+* [[Query vars]]
 * [[Similar plugins]]
