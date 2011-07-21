@@ -23,3 +23,7 @@ function my_connection_types() {
 }
 add_action( 'init', 'my_connection_types', 100 );
 ```
+
+The P2P_Box_Multiple class is defined in [[ui/box.php|https://github.com/scribu/wp-posts-to-posts/blob/master/ui/box.php]].
+
+**Warning**: At this time, there is no guarantee that the methods will remain unchanged between plugin releases.
