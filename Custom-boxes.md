@@ -10,8 +10,13 @@ function my_connection_types() {
 
 	class My_P2P_Box extends P2P_Box_Multiple {
 
-		function get_box_title() {
-			return 'It works!';
+		protected function get_query_vars( $post_id, $page, $search ) {
+			$query_vars = parent::get_query_vars( $post_id, $page, $search );
+
+			// We want to only be able to connect posts that have the 'foo' tag.
+			$query_vars['tag'] = 'foo';
+
+			return $query_vars;
 		}
 	}
 
