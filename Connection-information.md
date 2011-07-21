@@ -54,7 +54,7 @@ echo '</ul>';
 wp_reset_postdata();
 ```
 
-You might notice that p2p_get_meta() looks very similar to the [[http://codex.wordpress.org/Function_Reference/get_post_meta]] function. The only difference is that, instead of a post id, you're using a connection id.
+You might notice that p2p_get_meta() looks very similar to the [[get_post_meta()|http://codex.wordpress.org/Function_Reference/get_post_meta]] function. The only difference is that, instead of a post id, you're using a connection id.
 
 ### Querying connections by their fields
 
