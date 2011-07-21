@@ -1,0 +1,25 @@
+Sometimes, the args that `p2p_register_connection_type()` accepts just aren't enough. In these cases, you can get your hands dirty by passing a custom class that is used to render the connection box.
+
+The usual way of doing this is by [[extending|http://php.net/manual/en/language.oop5.inheritance.php]] the P2P_Box_Multiple class, like so:
+
+```php
+<?php
+function my_connection_types() {
+	if ( !function_exists( 'p2p_register_connection_type' ) )
+		return;
+
+	class My_P2P_Box extends P2P_Box_Multiple {
+
+		function get_box_title() {
+			return 'It works!';
+		}
+	}
+
+	p2p_register_connection_type( array(
+		'from' => 'post',
+		'to' => 'page',
+		'box' => 'My_P2P_Box'
+	) );
+}
+add_action( 'init', 'my_connection_types', 100 );
+```
