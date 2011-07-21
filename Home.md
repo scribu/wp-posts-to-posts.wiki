@@ -7,6 +7,7 @@ Tutorials:
 1. [[Reciprocal connections]]
 1. [[Looping The Loop]]
 1. [[Connection information]]
+1. [[Custom boxes]]
 
 Reference:
 
