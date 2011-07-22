@@ -13,7 +13,7 @@ The plugin comes with several custom query vars that you can use with WP_Query, 
 ### [[Connection information]]
 * connected_meta
 
-### [[Connection ordering]] (0.8-alpha)
+### [[Connection ordering]]
 * connected_orderby
 * connected_order
 * connected_order_num
