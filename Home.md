@@ -15,3 +15,7 @@ Reference:
 * [[Architecture]]
 * [[Query vars]]
 * [[Similar plugins]]
+
+Misc:
+
+If you're using WPML, try [P2P-WPML](https://github.com/cubica/p2p-wpml).
