@@ -8,7 +8,6 @@ Tutorials:
 1. [[Connection information]]
 1. [[Connection ordering]]
 1. [[Looping The Loop]]
-1. [[Custom boxes]]
 
 Reference:
 
