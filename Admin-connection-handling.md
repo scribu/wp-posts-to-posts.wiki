@@ -14,8 +14,8 @@ function my_connection_types() {
 
 	class My_Connections_Handler extends P2P_Connections_Handler {
 
-		protected function get_query_vars( $post_id, $page, $search ) {
-			$query_vars = parent::get_query_vars( $post_id, $page, $search );
+		protected function get_query_vars( $current_post_id, $page, $search ) {
+			$query_vars = parent::get_query_vars( $current_post_id, $page, $search );
 
 			// We want to only be able to connect posts that have the 'foo' tag.
 			$query_vars['tag'] = 'foo';
