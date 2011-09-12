@@ -1,3 +1,5 @@
+**0.9-alpha only**
+
 Sometimes, the args that `p2p_register_connection_type()` accepts just aren't enough. In these cases, you can get your hands dirty by passing a custom class that is used to render the connection box.
 
 The usual way of doing this is by [[extending|http://php.net/manual/en/language.oop5.inheritance.php]] the P2P_Box_Multiple class, like so:
@@ -8,7 +10,7 @@ function my_connection_types() {
 	if ( !function_exists( 'p2p_register_connection_type' ) )
 		return;
 
-	class My_P2P_Box extends P2P_Box_Multiple {
+	class My_Connections_Handler extends P2P_Connections_Handler {
 
 		protected function get_query_vars( $post_id, $page, $search ) {
 			$query_vars = parent::get_query_vars( $post_id, $page, $search );
@@ -23,12 +25,10 @@ function my_connection_types() {
 	p2p_register_connection_type( array(
 		'from' => 'post',
 		'to' => 'page',
-		'box' => 'My_P2P_Box'
+		'connections_handler' => 'My_Connections_Handler'
 	) );
 }
 add_action( 'init', 'my_connection_types', 100 );
 ```
 
-The P2P_Box_Multiple class is defined in [[ui/box.php|https://github.com/scribu/wp-posts-to-posts/blob/master/ui/box.php]].
-
-**Warning**: At this time, there is no guarantee that the methods will remain unchanged between plugin releases.
+The P2P_Connections_Handler class is defined in [admin/data.php](https://github.com/scribu/wp-posts-to-posts/blob/master/admin/data.php).
