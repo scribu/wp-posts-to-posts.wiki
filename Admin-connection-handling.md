@@ -1,8 +1,10 @@
 **0.9-alpha only**
 
-Sometimes, the args that `p2p_register_connection_type()` accepts just aren't enough. In these cases, you can get your hands dirty by passing a custom class that is used to render the connection box.
+Say you want to only allow connections to posts that have a certain tag or order posts alphabetically instead of chronologically.
 
-The usual way of doing this is by [[extending|http://php.net/manual/en/language.oop5.inheritance.php]] the P2P_Box_Multiple class, like so:
+P2P boxes internally use a class called [P2P_Connections_Handler](https://github.com/scribu/wp-posts-to-posts/blob/master/admin/data.php), which is responsible for enforcing connection policies, such as 'prevent_duplicates'.
+
+You can subclass the P2P_Connections_Handler class and pass it to p2p_register_connection_type(), like so:
 
 ```php
 <?php
@@ -30,5 +32,3 @@ function my_connection_types() {
 }
 add_action( 'init', 'my_connection_types', 100 );
 ```
-
-The P2P_Connections_Handler class is defined in [admin/data.php](https://github.com/scribu/wp-posts-to-posts/blob/master/admin/data.php).
