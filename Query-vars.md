@@ -1,4 +1,4 @@
-The plugin comes with several custom query vars that you can use with WP_Query, get_posts() etc.:
+The plugin comes with several custom query vars that you can use with [WP_Query](http://codex.wordpress.org/Class_Reference/WP_Query):
 
 ### [[Basic usage]]
 * connected
