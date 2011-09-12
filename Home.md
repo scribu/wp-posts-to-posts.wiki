@@ -13,8 +13,9 @@ Reference:
 
 * [[Architecture]]
 * [[Query vars]]
-* [[Similar plugins]]
+* [[Admin box filters]]
 
 Misc:
 
-If you're using WPML, try [P2P-WPML](https://github.com/cubica/p2p-wpml).
+* [P2P-WPML](https://github.com/cubica/p2p-wpml) - integration with WPML
+* [[Similar plugins]]
