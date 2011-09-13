@@ -68,15 +68,12 @@ $connected = new WP_Query( array(
 
 // Display connected posts
 echo '<p>Related posts:</p>';
-echo '<ul>';
-while ( $connected->have_posts() ) : $connected->the_post();
-	echo '<li>';
-	the_title();
-	echo '</li>';
-endwhile;
-echo '</ul>';
+
+p2p_list_posts( $connected );
 
 // Prevent weirdness
 wp_reset_postdata();
 ?>
 ```
+
+In this case, we just use `p2p_list_posts()`, which does the same thing as the `while` loop.
