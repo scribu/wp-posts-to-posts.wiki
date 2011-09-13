@@ -43,7 +43,7 @@ echo '<p>Related pages:</p>';
 echo '<ul>';
 while ( $connected->have_posts() ) : $connected->the_post();
 	echo '<li>';
-	the_title();
+	<a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
 	echo '</li>';
 endwhile;
 echo '</ul>';
