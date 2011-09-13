@@ -43,9 +43,7 @@ $connected = new WP_Query( array(
 <p>Related pages:</p>
 <ul>
 <?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
-<li>
-	<a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
-</li>
+	<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
 <?php endwhile; ?>
 </ul>
 
