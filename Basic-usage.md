@@ -39,15 +39,17 @@ $connected = new WP_Query( array(
 ) );
 
 // Display connected pages
-echo '<p>Related pages:</p>';
-echo '<ul>';
-while ( $connected->have_posts() ) : $connected->the_post();
-	echo '<li>';
+?>
+<p>Related pages:</p>
+<ul>
+<?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
+<li>
 	<a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
-	echo '</li>';
-endwhile;
-echo '</ul>';
+</li>
+<?php endwhile; ?>
+</ul>
 
+<?php 
 // Prevent weirdness
 wp_reset_postdata();
 ?>
