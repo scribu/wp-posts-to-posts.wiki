@@ -9,7 +9,7 @@ You can do this with a little bit of PHP:
 ```php
 <?php
 function order_pages_by_title( $args, $context ) {
-	if ( 'page' == $context['to'] ) {
+	if ( 'page' == $args['post_type'] ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
 	}
@@ -29,4 +29,4 @@ Here are the filters which you can use for altering the admin boxes behaviour:
 All of the above filters pass two parameters:
 
 * array `$args` - the current arguments that are being filtered.
-* array `$context` - information about the current connection type.
+* object `$context` - the current P2P_Connection_Type instance.
