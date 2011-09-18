@@ -41,7 +41,7 @@ $connected = $my_connection_type->get_connected( get_queried_object_id() );
 // Display connected pages
 if ( $connected->have_posts() ) :
 ?>
-<p>Related pages:</p>
+<h3>Related pages:</h3>
 <ul>
 <?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
 	<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
@@ -70,7 +70,7 @@ $connected = $my_connection_type->get_connected( get_queried_object_id() );
 // Display connected posts
 if ( $connected->have_posts() ) :
 ?>
-<p>Related posts:</p>
+<h3>Related posts:</h3>
 <ul>
 <?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
 	<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
@@ -87,18 +87,20 @@ endif;
 
 You can see the code is almost identical.
 
-As a shortcut, we can use p2p_list_posts(). So, instead of:
+### Using p2p_list_posts()
+
+If you just want to display a simple list of post links, you can use p2p_list_posts():
 
 ```php
-<ul>
-<?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
-	<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
-<?php endwhile; ?>
-</ul>
-```
+<?php
+global $my_connection_type;
 
-you can write:
+// Find connected posts
+$connected = $my_connection_type->get_connected( get_queried_object_id() );
 
-```php
-<?php p2p_list_posts( $connected ); ?>
+// Display connected posts
+p2p_list_posts( $connected, array(
+	'before_list' => '<h3>Related posts:</h3><ul>'
+) );
+?>
 ```
