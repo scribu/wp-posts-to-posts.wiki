@@ -15,7 +15,7 @@ function get_related_posts( $post_id ) {
 		'suppress_filters' => false
 	) );
 
-	// No related posts if there's no page relating them
+	// No related posts if there's no page connecting them
 	if ( empty( $related_pages ) )
 		return array();
 
@@ -37,20 +37,20 @@ function get_related_posts( $post_id ) {
 function get_related_posts( $post_id ) {
 	global $my_connection_type;
 
-    // Get the page connected to the post
-    $related_pages = $my_connection_type->get_connected( $post_id );
+	// Get the page connected to the post
+	$related_pages = $my_connection_type->get_connected( $post_id );
 
-    // No related posts if there's no page relating them
-    if ( !$related_pages->have_posts() )
-        return array();
+	// No related posts if there's no page connecting them
+	if ( !$related_pages->have_posts() )
+		return array();
 
 	// Get the id of the first page
 	$page_id = $related_pages->posts[0]->ID;
 
-    // Get the other posts connected to the same page, except the current post
-    return $my_connection_type->get_connected( $page_id, array(
-        'post__not_in' => array( $post_id ),
-    ) );
+	// Get the other posts connected to the same page, except the current post
+	return $my_connection_type->get_connected( $page_id, array(
+		'post__not_in' => array( $post_id ),
+	) );
 }
 ```
 
