@@ -29,13 +29,6 @@ To display connection information, you use the connection id, which can be found
 
 ```php
 <?php
-$connected = new WP_Query( array(
-	'post_type' => 'post',
-	'connected_from' => get_queried_object_id()
-) );
-
-echo '<p>Related posts:</p>';
-echo '<ul>';
 while( $connected->have_posts() ) : $connected->the_post();
 	echo '<li>';
 
@@ -49,9 +42,6 @@ while( $connected->have_posts() ) : $connected->the_post();
 
 	echo '</li>';
 endwhile;
-echo '</ul>';
-
-wp_reset_postdata();
 ```
 
 You might notice that p2p_get_meta() looks very similar to the [[get_post_meta()|http://codex.wordpress.org/Function_Reference/get_post_meta]] function. The only difference is that, instead of a post id, you're using a connection id.
@@ -60,12 +50,24 @@ You might notice that p2p_get_meta() looks very similar to the [[get_post_meta()
 
 Finally, it's also possible to filter connections depending on what metadata they have.
 
+#### 0.8
+
 ```php
 <?php
 $connected = new WP_Query( array(
 	'post_type' => 'post',
 	'connected_from' => get_queried_object_id()
 
+	// We're only interested in 'strong' connections
+	'connected_meta' => array( 'type' => 'strong' )
+) );
+```
+
+#### 0.9-alpha3
+
+```php
+<?php
+$connected = $my_connection_type->get_connected( get_queried_object_id(), array(
 	// We're only interested in 'strong' connections
 	'connected_meta' => array( 'type' => 'strong' )
 ) );
