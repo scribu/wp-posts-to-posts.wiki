@@ -1,5 +1,3 @@
-**0.9-alpha only!**
-
 ### Ordering pages alphabetically
 
 When creating connections, say you want to order pages alphabetically instead of chronologically in the All tab.
