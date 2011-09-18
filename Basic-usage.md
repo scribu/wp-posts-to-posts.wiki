@@ -1,5 +1,7 @@
 In the following tutorial we will be creating connections between posts and pages and then displaying them in various ways.
 
+# 0.8
+
 ### Registering a connection type
 
 The first thing you'll want to do is register a connection type. This will add a nice connection box to the post editing screen.
