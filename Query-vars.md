@@ -5,11 +5,6 @@ The plugin comes with several custom query vars that you can use with [WP_Query]
 * connected_to
 * connected_from
 
-### [[Looping The Loop]]
-* each_connected
-* each_connected_to
-* each_connected_from
-
 ### [[Connection information]]
 * connected_meta
 
