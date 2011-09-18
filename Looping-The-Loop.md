@@ -15,18 +15,7 @@ You could just copy the code you used for a single post:
 
 		// Display connected pages
 		echo '<p>Related pages:</p>';
-		echo '<ul>';
-		foreach ( $connected->posts as $post ) {
-			setup_postdata( $post );
-
-			echo '<li>';
-			the_title();
-			echo '</li>';
-		}
-		echo '</ul>';
-
-		// Prevent weirdness
-		wp_reset_postdata();
+		p2p_list_posts( $connected );
 	?>
 
 <?php endwhile; ?>
@@ -57,18 +46,7 @@ $my_connection_type->each_connected( $wp_query );
 	<?php
 		// Display connected pages
 		echo '<p>Related pages:</p>';
-		echo '<ul>';
-		foreach ( $post->connected as $post ) {
-			setup_postdata( $post );
-
-			echo '<li>';
-			the_title();
-			echo '</li>';
-		}
-		echo '</ul>';
-
-		// Prevent weirdness
-		wp_reset_postdata();
+		p2p_list_posts( $post->connected );		
 	?>
 
 <?php endwhile; ?>
@@ -76,4 +54,4 @@ $my_connection_type->each_connected( $wp_query );
 
 `$my_connection_type->each_connected()` runs a single query, which is much more efficient.
 
-The only other difference is that instead of looping over `$connected->posts`, we loop over `$post->connected`.
+The only other difference is that instead of looping over `$connected`, we loop over `$post->connected`.
