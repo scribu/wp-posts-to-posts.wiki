@@ -8,18 +8,24 @@ You define additional fields in the p2p_register_connection_type() call, like so
 
 ```php
 <?php
-p2p_register_connection_type( array(
+$my_connection_type = p2p_register_connection_type( array(
 	'from' => 'post',
 	'to' => 'page',
  
 	'fields' => array(
 		'count' => 'Count',
-		'type' => 'Type'
+		'type' => array( 
+			'title' => 'Type',
+			'values' => array( 'strong', 'weak' )
+		)
 	)
 ) );
 ```
 
-Each key in the 'fields' array represents a connection field, while it's associated value is the title for that field. They will show up as additional columns in the connection box in the admin.
+Each connection in the box will now have two additional columns:
+
+* a Count column, with a simple text input.
+* a Type column, with a dropdown with two possible values: strong and weak.
 
 Ok, now you can input additional connection information, but how do you access it afterwards?
 
@@ -50,25 +56,26 @@ You might notice that p2p_get_meta() looks very similar to the [[get_post_meta()
 
 Finally, it's also possible to filter connections depending on what metadata they have.
 
-#### 0.8
-
-```php
-<?php
-$connected = new WP_Query( array(
-	'post_type' => 'post',
-	'connected_from' => get_queried_object_id()
-
-	// We're only interested in 'strong' connections
-	'connected_meta' => array( 'type' => 'strong' )
-) );
-```
-
-#### 0.9-alpha3
-
 ```php
 <?php
 $connected = $my_connection_type->get_connected( get_queried_object_id(), array(
 	// We're only interested in 'strong' connections
 	'connected_meta' => array( 'type' => 'strong' )
+) );
+```
+
+Or you could use the more advanced [meta_query](http://codex.wordpress.org/Class_Reference/WP_Query#Custom_Field_Parameters) syntax:
+
+```php
+<?php
+$connected = $my_connection_type->get_connected( get_queried_object_id(), array(
+	// We're only interested in connections with a count bigger than 5
+	'connected_meta' => array(
+		array(
+			'key' => 'count',
+			'value' => 5,
+			'compare' => '>'
+		)
+	)
 ) );
 ```
