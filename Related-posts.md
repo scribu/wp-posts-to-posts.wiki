@@ -1,4 +1,4 @@
-Continuing from the [[Basic usage]] tutorial, let's say that when viewing a single post, you don't want to show the connected page, but other posts connected to the same page. 
+Continuing from the [[Basic usage]] tutorial, let's say that when viewing a single post, you don't want to show the connected page, but other posts connected to the same page.
 
 First, you will have to create a function in your `functions.php` theme file:
 
@@ -33,20 +33,7 @@ It takes a post id and returns an array of related posts.
 Now that we have the logic for finding related posts, all we need to do is display them:
 
 ```php
-<?php
-$related_posts = get_related_posts( get_queried_object_id() );
-
-echo '<ul>';
-foreach ( $related_posts as $post ) {
-	setup_postdata( $post );
-
-	echo '<li>';
-	the_title();
-	echo '</li>';
-}
-echo '</ul>';
-
-wp_reset_postdata();
+<?php p2p_list_posts( get_related_posts( get_queried_object_id() ) ); ?>
 ```
 
 The above code would go in `single.php`
