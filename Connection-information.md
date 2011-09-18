@@ -74,7 +74,8 @@ $connected = $my_connection_type->get_connected( get_queried_object_id(), array(
 		array(
 			'key' => 'count',
 			'value' => 5,
-			'compare' => '>'
+			'compare' => '>',
+			'type' => 'numeric',
 		)
 	)
 ) );
