@@ -19,7 +19,7 @@ function get_related_posts( $post_id ) {
 	if ( empty( $related_pages ) )
 		return array();
 
-	// Get the other posts connected to the same page
+	// Get the other posts connected to the same page, except the current post
 	return get_posts( array(
 		'post_type' => 'post',
 		'post__not_in' => array( $post_id ),
