@@ -13,6 +13,7 @@ Reference:
 
 * [[Architecture]]
 * [[Query vars]]
+* [[p2p_register_connection_type()]]
 * [[Admin box filters]]
 
 Misc:
