@@ -101,8 +101,9 @@ global $my_connection_type;
 $connected = $my_connection_type->get_connected( get_queried_object_id() );
 
 // Display connected posts
-p2p_list_posts( $connected, array(
-	'before_list' => '<h3>Related posts:</h3><ul>'
-) );
+if ( $connected->have_posts() ) :
+	echo '<h3>Related posts</h3>';
+	p2p_list_posts( $connected );
+endif;
 ?>
 ```
