@@ -11,9 +11,9 @@ Tutorials:
 
 Reference:
 
+* [[p2p_register_connection_type()]]
 * [[Architecture]]
 * [[Query vars]]
-* [[p2p_register_connection_type()]]
 * [[Admin box filters]]
 
 Misc:
