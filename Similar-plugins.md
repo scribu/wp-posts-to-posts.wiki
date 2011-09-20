@@ -1,4 +1,4 @@
-In alphabetical order:
+Some other plugins that do manual post connections (in alphabetical order):
 
 * [Custom Post Relationships](http://wordpress.org/extend/plugins/custom-post-relationships/)
 * [Microkid's Related Posts](http://wordpress.org/extend/plugins/microkids-related-posts/)
