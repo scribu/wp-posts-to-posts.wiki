@@ -56,6 +56,12 @@ Example: `'title' => 'Friends With'`
 
 Example: `'title' => array( 'from' => 'Cast', 'to' => 'Played in' )`
 
+**'show_ui'**
+
+Wether to show the admin connection box at all. You will need this if you want to roll your own metabox.
+
+Example: `'show_ui' => false`
+
 **'reciprocal'**
 
 Wether to show the box on both sides of the connection. 
