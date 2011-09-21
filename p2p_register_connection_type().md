@@ -1,54 +1,71 @@
+A list of all the parameters that `p2p_register_connection_type()` accepts:
+
 **'from'**
 
 The first end of the connection. Needs to be a valid post type.
 
-* Type: `string`
+Example: `'from' => 'post'`
 
 **'to'**
 
 The second end of the connection. Needs to be a valid post type.
 
-* Type: `string`
+Example: `'to' => 'page'`
 
 **'fields'**
 
 Custom connection fields editable by the user (optional).
 
-* Type: `array( key => Title )`
+Example:
+
+```
+'fields' => array(
+  'role' => 'Role',
+  'role_type' => array(
+    'title' => 'Role Type',
+    'values' => array(
+      'lead' => 'Lead',
+      'supporting' => 'Supporting',
+    )
+)
+```
 
 **'data'**
 
-Custom connection fields not editable by the user (optional).
+Hidden connection fields, used to differentiate between connection types.
 
-* Type: `array( key => value )`
+Example: `'data' => array( 'type' => 'friendship' )`
 
 **'sortable'**
 
 A custom field key used to add a special column that allows manual connection ordering. Default: false.
 
-* Type: `string`
+Example: `'sortable' => '_order'`
 
 **'prevent_duplicates'**
 
 Wether to disallow duplicate connections between the same two posts. Default: true.
 
-* Type: `bool`
+Example: `'prevent_duplicates' => true`
 
 **'title'**
 
 The box's title. Default: 'Connected {$post_type}s'
 
-* Type: `string|array`
+Example: `'title' => 'Friends With`
+
+Example: `'title' => array( 'from' => 'Cast', 'to' => 'Played in' )`
 
 **'reciprocal'**
 
 Wether to show the box on both sides of the connection. 
 
-* Type: `bool`
-* Default: false
+Example: `'reciprocal' => true`
 
 **'context'**
 
 Where should the box show up by default. Possible values: 'advanced' or 'side'.
 
-* Type: `string`
+Example: `'context' => 'advanced'`
+
+For a full example, see [[Basic usage]].
