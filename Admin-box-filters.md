@@ -1,6 +1,6 @@
 ### Ordering pages alphabetically
 
-When creating connections, say you want to order pages alphabetically instead of chronologically in the All tab.
+When creating connections, say you want to order pages alphabetically instead of chronologically in the 'View All' tab.
 
 You can do this with a little bit of PHP:
 
