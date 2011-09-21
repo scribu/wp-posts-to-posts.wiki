@@ -52,7 +52,7 @@ Example: `'prevent_duplicates' => true`
 
 The box's title. Default: 'Connected {$post_type}s'
 
-Example: `'title' => 'Friends With`
+Example: `'title' => 'Friends With'`
 
 Example: `'title' => array( 'from' => 'Cast', 'to' => 'Played in' )`
 
