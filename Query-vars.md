@@ -1,4 +1,4 @@
-The plugin comes with several custom query vars that you can use with [WP_Query](http://codex.wordpress.org/Class_Reference/WP_Query):
+The P2P_Connection_Type class doesn't query the database directly. Instead, it passes custom query vars to WP_Query, which are then handled by the P2P_Query class:
 
 ### [[Basic usage]]
 * connected
