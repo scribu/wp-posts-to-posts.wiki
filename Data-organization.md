@@ -1,4 +1,4 @@
-The plugin architecture went through several iterations.
+The plugin data organization went through several iterations.
 
 Version 0.1 simply used custom fields to store connections. This turned out to be slow, because the `wp_postmeta.meta_value` column is defined as `longtext`, with no index.
 
