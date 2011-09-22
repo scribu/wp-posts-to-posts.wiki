@@ -1,7 +1,11 @@
-The plugin comes with a few unit test. To run them, you need to have PHPUnit installed. Then:
+The plugin comes with a few unit test.
+
+To run them, you need to have PHPUnit installed and to set up the WP testing suite:
+
+https://github.com/scribu/wordpress-tests
+
+Then, just run:
 
 ```
-git clone git://github.com/scribu/wordpress-tests.git wp-tests
-cd wp-tests
 phpunit /path-to-p2p-dir/test/unit.php
 ```
