@@ -18,5 +18,5 @@ Reference:
 
 Misc:
 
+* [[Testing]]
 * [P2P-WPML](https://github.com/cubica/p2p-wpml) - integration with WPML
-* [[Similar plugins]]
