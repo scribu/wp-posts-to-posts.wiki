@@ -12,11 +12,15 @@ Tutorials:
 Reference:
 
 * [[p2p_register_connection_type()]]
-* [[Query vars]]
-* [[Data organization]]
 * [[Admin box filters]]
+* [[Query vars]]
+
+For developers:
+
+* [[Data organization]]
+* [[Code organization]]
+* [[Testing]]
 
 Misc:
 
-* [[Testing]]
 * [P2P-WPML](https://github.com/cubica/p2p-wpml) - integration with WPML
