@@ -2,8 +2,7 @@ The P2P_Connection_Type class doesn't query the database directly. Instead, it p
 
 ### [[Basic usage]]
 * connected
-* connected_to
-* connected_from
+* connected_direction
 
 ### [[Connection information]]
 * connected_meta
