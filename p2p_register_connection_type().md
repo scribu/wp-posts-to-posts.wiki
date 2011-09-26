@@ -6,6 +6,10 @@ The first end of the connection. Needs to be a valid post type.
 
 Example: `'from' => 'post'`
 
+It can also be an array of post types:
+
+Example: `'from' => array( 'post', 'page' )`
+
 **'to'**
 
 The second end of the connection. Needs to be a valid post type.
