@@ -25,6 +25,8 @@ add_action( 'init', 'my_connection_types', 100 );
 ?>
 ```
 
+All the parameters are described in [[p2p_register_connection_type()]].
+
 Go to the admin area and create a few connections.
 
 ### Displaying connected pages
