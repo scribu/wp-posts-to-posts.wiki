@@ -2,7 +2,7 @@ This guide is meant for developers wanting to hack on the plugin code.
 
 ### Setup
 
-- Make a fork and clone it:
+Make a fork and clone it:
 
 ```
 git clone git@github.com:{YOUR GITHUB USERNAME}/wp-posts-to-posts.git posts-to-posts
@@ -11,9 +11,11 @@ git submodule update --init
 git submodule foreach --recursive git submodule update --init
 ```
 
+You can now work on the PHP and CSS files.
+
 ### JavaScript
 
-Don't modify admin/box.js directly. Instead:
+Don't modify `admin/box.js` directly. Instead:
 
 - [Install node.js](https://gist.github.com/579814) and [npm](http://npmjs.org/).
 
