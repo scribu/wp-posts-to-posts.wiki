@@ -25,6 +25,8 @@ add_action( 'init', 'my_connection_types', 100 );
 ?>
 ```
 
+If you call `p2p_register_connection_type()` directly from your functions.php file, it won't work. It needs to be placed into a function hooked to 'init', as above.
+
 All the parameters are described in [[p2p_register_connection_type()]].
 
 Go to the admin area and create a few connections.
