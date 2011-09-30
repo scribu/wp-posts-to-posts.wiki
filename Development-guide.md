@@ -1,4 +1,4 @@
-This guide is meant for developers wanting to hack on the Posts 2 Posts plugin code.
+This guide is meant for developers wanting to hack on the plugin code.
 
 ### Setup
 
