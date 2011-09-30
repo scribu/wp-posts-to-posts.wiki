@@ -19,7 +19,7 @@ For developers:
 
 * [[Data organization]]
 * [[Code organization]]
-* [[Testing]]
+* [[Development guide]]
 
 Misc:
 
