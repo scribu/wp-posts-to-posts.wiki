@@ -11,7 +11,7 @@ git submodule update --init
 git submodule foreach --recursive git submodule update --init
 ```
 
-- [Install node.js](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager) and [npm](http://npmjs.org/).
+- [Install node.js](https://gist.github.com/579814) and [npm](http://npmjs.org/).
 
 - Install [Coco](https://github.com/satyr/coco):
 
@@ -25,7 +25,7 @@ To generate the `admin/box.js` file, run:
 ./bin/coco-watch
 ```
 
-It will continue to run and recompile the .co file if you make changes to it.
+It will continue to run and recompile if you make changes to the `admin/box.co` file.
 
 To stop it, press Ctrl + C.
 
