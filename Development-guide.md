@@ -11,6 +11,10 @@ git submodule update --init
 git submodule foreach --recursive git submodule update --init
 ```
 
+### JavaScript
+
+Don't modify admin/box.js directly. Instead:
+
 - [Install node.js](https://gist.github.com/579814) and [npm](http://npmjs.org/).
 
 - Install [Coco](https://github.com/satyr/coco):
