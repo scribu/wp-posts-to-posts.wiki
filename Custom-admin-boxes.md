@@ -1,4 +1,6 @@
-If the admin box filters are not enough and you want to roll your own admin box, you can do that:
+If the [[admin box filters]] are not enough and you want complete control of the admin interface, you can roll your own admin box.
+
+Here's some code to get you started:
 
 ```php
 <?php
