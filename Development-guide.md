@@ -39,6 +39,6 @@ To stop it, press Ctrl + C.
 
 The plugin comes with a few unit tests.
 
-1. Install PHPUnit.
+1. Install [PHPUnit](https://github.com/sebastianbergmann/phpunit/).
 2. Install the WP testing suite: https://github.com/nb/wordpress-tests
 3. Run `./bin/test /path-to-wp-tests-dir/`
