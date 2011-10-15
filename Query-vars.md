@@ -10,14 +10,36 @@ The P2P_Connection_Type class doesn't query the database directly. Instead, it p
 
 Shortcuts:
 
-`'connected' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'any' )`
-`'connected_to' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'to' )`
-`'connected_from' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'from' )`
+* `'connected' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'any' )`
+* `'connected_to' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'to' )`
+* `'connected_from' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'from' )`
 
 ### [[Connection information]]
-* 'connected_meta': `array( $meta_key => $meta_value )` or `meta_query` syntax
+
+```
+'connected_meta' => array(
+  $meta_key => $meta_value
+)
+```
+
+or
+
+```
+'connected_meta' => array(
+  array(
+    'key' => $meta_key,
+    'value' => $meta_value,
+    'compare' => '<'
+  )
+)
+```
+
+The second syntax is the same as for 'meta_query': http://codex.wordpress.org/Class_Reference/WP_Query#Custom_Field_Parameters
 
 ### [[Connection ordering]]
-* 'connected_orderby': $meta_key
-* 'connected_order': 'asc' or 'desc'
-* 'connected_order_num': true or false
+
+```
+'connected_orderby' => $meta_key
+'connected_order' => 'asc' or 'desc'
+'connected_order_num' => true or false
+```
