@@ -1,13 +1,13 @@
 The P2P_Connection_Type class doesn't query the database directly. Instead, it passes custom query vars to WP_Query, which are then handled by the P2P_Query class:
 
 ### [[Basic usage]]
-* connected
-* connected_direction
+* 'connected': 'any', post id or array of post ids
+* 'connected_direction': 'any', 'from' or 'to'
 
 ### [[Connection information]]
-* connected_meta
+* 'connected_meta': `array( $meta_key => $meta_value )` or `meta_query` syntax
 
 ### [[Connection ordering]]
-* connected_orderby
-* connected_order
-* connected_order_num
+* 'connected_orderby': $meta_key
+* 'connected_order': 'asc' or 'desc'
+* 'connected_order_num': true or false
