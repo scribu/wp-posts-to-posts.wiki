@@ -18,8 +18,8 @@ Reference:
 For developers:
 
 * [[Data organization]]
-* [Class & Function reference](http://scribu.github.com/wp-posts-to-posts)
 * [[Development guide]]
+* [Code reference](http://scribu.github.com/wp-posts-to-posts)
 
 Misc:
 
