@@ -12,14 +12,13 @@ Tutorials:
 
 Reference:
 
-* [[p2p_register_connection_type()]]
 * [[Admin box filters]]
 * [[Query vars]]
 
 For developers:
 
 * [[Data organization]]
-* [[Code organization]]
+* [Class & Function reference](http://scribu.github.com/wp-posts-to-posts)
 * [[Development guide]]
 
 Misc:
