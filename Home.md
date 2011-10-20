@@ -17,9 +17,9 @@ Reference:
 
 For developers:
 
+* [Code reference](http://scribu.github.com/wp-posts-to-posts)
 * [[Data organization]]
 * [[Development guide]]
-* [Code reference](http://scribu.github.com/wp-posts-to-posts)
 
 Misc:
 
