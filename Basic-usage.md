@@ -62,6 +62,8 @@ endif;
 ?>
 ```
 
+Note that `get_queried_object_id()` will only work when viewing a single post. When viewing a category archive, for example, it will return the category id, which Posts 2 Posts won't know how to handle.
+
 ### Displaying connected posts
 
 We can also do the opposite: display posts that connect *to* the current page. The following code goes in your theme's `page.php` file:
