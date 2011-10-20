@@ -14,10 +14,10 @@ function get_related_posts( $post_id ) {
 	if ( !$related_pages->have_posts() )
 		return array();
 
-	// Get the id of the pages
+	// Get the page ids
 	$page_ids = wp_list_pluck( $related_pages->posts, 'ID' );
 
-	// Get the other posts connected to the same page, except the current post
+	// Get the other posts connected to the same pages, except the current post
 	return $my_connection_type->get_connected( $page_ids, array(
 		'post__not_in' => array( $post_id ),
 	) );
