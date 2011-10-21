@@ -9,10 +9,8 @@ add_action( 'init', 'init_my_connection_type', 100 );
 add_action( 'add_meta_boxes', 'register_my_meta_box' );
 
 function init_my_connection_type() {
-	// Keep a reference to the connection type; we'll need it later
-	global $my_connection_type;
-
-	$my_connection_type = p2p_register_connection_type( array(
+	p2p_register_connection_type( array(
+		'id' => 'posts_pages',
 		'from' => 'post',
 		'to' => 'page',
 		'show_ui' => false
@@ -24,11 +22,9 @@ function register_my_meta_box() {
 }
 
 function render_my_meta_box( $post ) {
-	global $my_connection_type;
-
 	echo 'This is my box.';
 
-	p2p_list_posts( $my_connection_type->get_connected( $post->ID ) );
+	p2p_list_posts( p2p_type( 'posts_pages' )->get_connected( $post->ID ) );
 }
 ```
 
