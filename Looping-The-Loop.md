@@ -11,7 +11,7 @@ You could just copy the code you used for a single post:
 
 	<?php
 		// Find connected pages
-		$connected = $my_connection_type->get_connected( $post->ID );
+		$connected = p2p_type( 'posts_pages' )->get_connected( $post->ID );
 
 		// Display connected pages
 		echo '<p>Related pages:</p>';
@@ -36,7 +36,7 @@ Here's how that would look like:
 ```php
 <?php
 // Find connected pages (for all posts)
-$my_connection_type->each_connected( $wp_query );
+p2p_type( 'posts_pages' )->each_connected( $wp_query );
 ?>
 
 <?php while ( have_posts() ) : the_post(); ?>
@@ -52,6 +52,6 @@ $my_connection_type->each_connected( $wp_query );
 <?php endwhile; ?>
 ```
 
-`$my_connection_type->each_connected()` runs a single query, which is much more efficient.
+`p2p_type( 'posts_pages' )->each_connected()` runs a single query, which is much more efficient.
 
 The only other difference is that instead of looping over `$connected`, we loop over `$post->connected`.
