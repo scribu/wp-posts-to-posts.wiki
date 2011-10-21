@@ -1,7 +1,8 @@
 When [[registering a connection type|Basic usage]], you can set the 'reciprocal' flag:
 
 ```php
-	$my_connection_type = p2p_register_connection_type( array( 
+	p2p_register_connection_type( array( 
+		'id' => 'posts_pages',
 		'from' => 'post',
 		'to' => 'page',
 		'reciprocal' => true
