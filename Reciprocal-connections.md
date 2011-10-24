@@ -53,3 +53,5 @@ To get the _manager_ for the current post, you can do this:
 ```php
 $connected = p2p_type( 'employee_manager' )->set_direction( 'to' )->get_connected( $post_id );
 ```
+
+If you only want to show a single box, you can set `'show_ui' => 'from'` or `'show_ui' => 'to'` when calling p2p_register_connection_type().
