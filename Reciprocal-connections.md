@@ -11,21 +11,6 @@ p2p_register_connection_type( array(
 
 Because 'post' appears twice, when editing a post in the administration area, P2P can't tell if you want to create a connection _from_ the current post or _to_ the current post. There are two ways to handle this:
 
-### 'reciprocal' => false (default)
-
-```php
-p2p_register_connection_type( array( 
-	'from' => 'employee',
-	'to' => 'employee',
-	'cardinality' => 'one-to-many',
-	'title' => array( 'from' => 'Managed by', 'to' => 'Manages' )
-);
-```
-
-In this mode, when editing an employee, you will see two meta boxes, one titled 'Managed by' and another one titled 'Manages'.
-
-Arguably, you could also do this by making the 'employee' post type hierarchical, but with P2P you can change your mind and set `'cardinality' => 'many-to-many'` easily.
-
 ### 'reciprocal' => true
 
 ```php
@@ -38,3 +23,31 @@ p2p_register_connection_type( array(
 ```
 
 `'reciprocal' => true` simply means that the direction is not important. All connections will show up in a single box.
+
+### 'reciprocal' => false (default)
+
+```php
+p2p_register_connection_type( array( 
+	'id' => 'employee_manager',
+	'from' => 'employee',
+	'to' => 'employee',
+	'cardinality' => 'one-to-many',
+	'title' => array( 'from' => 'Managed by', 'to' => 'Manages' )
+);
+```
+
+In this mode, when editing an employee, you will see two meta boxes, one titled 'Managed by' and another one titled 'Manages'.
+
+Because this is an indeterminate post type, when calling `get_connected()`, the direction will always be 'from':
+
+```php
+$connected = p2p_type( 'employee_manager' )->get_connected( $post_id );
+```
+
+$connected will always contain a list of employees that the current post _manages_.
+
+To get the _manager_ for the current post, you can do this:
+
+```php
+$connected = p2p_type( 'employee_manager' )->set_direction( 'to' )->get_connected( $post_id );
+```
