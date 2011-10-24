@@ -22,7 +22,9 @@ p2p_register_connection_type( array(
 );
 ```
 
-`'reciprocal' => true` simply means that the direction is not important. All connections will show up in a single box and you can use `get_connected()` and `each_connected()` as usual.
+`'reciprocal' => true` simply means that the direction is not important; it's always set to 'any'.
+
+All connections will show up in a single box and you can use `get_connected()` and `each_connected()` as usual.
 
 ### 'reciprocal' => false (default)
 
