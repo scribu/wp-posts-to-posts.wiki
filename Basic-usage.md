@@ -86,20 +86,3 @@ endif;
 ```
 
 You can see the code is almost identical.
-
-### Using p2p_list_posts()
-
-If you just want to display a simple list of post links, you can use p2p_list_posts():
-
-```php
-<?php
-// Find connected posts
-$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() );
-
-// Display connected posts
-if ( $connected->have_posts() ) :
-	echo '<h3>Related posts</h3>';
-	p2p_list_posts( $connected );
-endif;
-?>
-```
