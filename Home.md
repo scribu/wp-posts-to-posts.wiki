@@ -12,12 +12,9 @@ Tutorials:
 
 Advanced tutorials:
 
+1. [[Query vars]]
+1. [[Admin box filters]]
 1. [[Custom admin boxes]]
-
-Reference:
-
-* [[Admin box filters]]
-* [[Query vars]]
 
 For developers:
 
