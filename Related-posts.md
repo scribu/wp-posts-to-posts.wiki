@@ -20,6 +20,7 @@ function get_related_posts( $post_id ) {
 		'post__not_in' => array( $post_id ),
 	) );
 }
+?>
 ```
 
 It takes a post id and returns a WP_Query instance with the related posts.
