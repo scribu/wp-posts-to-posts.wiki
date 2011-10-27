@@ -26,9 +26,9 @@ You can also pass an array instead of a long string:
 <?php
 p2p_list_posts( $connected, array(
 	'before_list' => '<h3>Related posts</h3><ol>',
-	'after_list' => '</ol>',
+	'after_list'  => '</ol>',
 	'before_item' => '<li>',
-	'after_item' => '</li>',
+	'after_item'  => '</li>',
 ) );
 ?>
 ```
