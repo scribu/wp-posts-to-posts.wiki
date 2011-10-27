@@ -1,4 +1,6 @@
-`p2p_list_posts()` is an utility function that, as it's name suggests, outputs a list.
+`p2p_list_posts()` is an utility function that, as it's name suggests, outputs a list of posts.
+
+It accepts either a WP_Query instance or a plain array of posts.
 
 Here's how we could rewrite the [[Basic usage]] example:
 
