@@ -19,3 +19,16 @@ To output links directly, without wrapping them in an unordered list, use:
 ```php
 <?php p2p_list_posts( $connected, 'before_list=&after_list=&before_item= &after_item=' ); ?>
 ```
+
+You can also pass an array instead of a long string:
+
+```php
+<?php
+p2p_list_posts( $connected, array(
+	'before_list' => '<h3>Related posts</h3><ol>',
+	'after_list' => '</ol>',
+	'before_item' => '<li>',
+	'after_item' => '</li>',
+) );
+?>
+```
