@@ -10,7 +10,7 @@ add_action( 'add_meta_boxes', 'register_my_meta_box' );
 
 function init_my_connection_type() {
 	p2p_register_connection_type( array(
-		'id' => 'posts_pages',
+		'id' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page',
 		'show_ui' => false
@@ -24,7 +24,7 @@ function register_my_meta_box() {
 function render_my_meta_box( $post ) {
 	echo 'This is my box.';
 
-	p2p_list_posts( p2p_type( 'posts_pages' )->get_connected( $post->ID ) );
+	p2p_list_posts( p2p_type( 'posts_to_pages' )->get_connected( $post->ID ) );
 }
 ```
 

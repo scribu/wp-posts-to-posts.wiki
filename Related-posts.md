@@ -6,7 +6,7 @@ First, you will have to create a function in your `functions.php` theme file:
 <?php
 function get_related_posts( $post_id ) {
 	// Get the page connected to the post
-	$related_pages = p2p_type( 'posts_pages' )->get_connected( $post_id );
+	$related_pages = p2p_type( 'posts_to_pages' )->get_connected( $post_id );
 
 	// No related posts if there's no page connecting them
 	if ( !$related_pages->have_posts() )
@@ -16,7 +16,7 @@ function get_related_posts( $post_id ) {
 	$page_id = $related_pages->posts[0]->ID;
 
 	// Get the other posts connected to the same pages, except the current post
-	return p2p_type( 'posts_pages' )->get_connected( $page_id, array(
+	return p2p_type( 'posts_to_pages' )->get_connected( $page_id, array(
 		'post__not_in' => array( $post_id ),
 	) );
 }

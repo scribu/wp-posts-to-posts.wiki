@@ -14,7 +14,7 @@ function my_connection_types() {
 		return;
 
 	p2p_register_connection_type( array(
-		'id' => 'posts_pages',
+		'id' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page'
 	) );
@@ -36,7 +36,7 @@ The next block of code will display a list of pages that are connected *from* th
 ```php
 <?php
 // Find connected pages
-$connected = p2p_type( 'posts_pages' )->get_connected( get_queried_object_id() );
+$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() );
 
 // Display connected pages
 if ( $connected->have_posts() ) :
@@ -65,7 +65,7 @@ We can also do the opposite: display posts that connect *to* the current page. T
 ```php
 <?php
 // Find connected posts
-$connected = p2p_type( 'posts_pages' )->get_connected( get_queried_object_id() );
+$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() );
 
 // Display connected posts
 if ( $connected->have_posts() ) :
@@ -94,7 +94,7 @@ If you just want to display a simple list of post links, you can use p2p_list_po
 ```php
 <?php
 // Find connected posts
-$connected = p2p_type( 'posts_pages' )->get_connected( get_queried_object_id() );
+$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() );
 
 // Display connected posts
 if ( $connected->have_posts() ) :

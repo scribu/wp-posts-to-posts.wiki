@@ -9,7 +9,7 @@ You define additional fields in the p2p_register_connection_type() call, like so
 ```php
 <?php
 p2p_register_connection_type( array(
-	'id' => 'posts_pages',
+	'id' => 'posts_to_pages',
 	'from' => 'post',
 	'to' => 'page',
  
@@ -59,7 +59,7 @@ Finally, it's also possible to filter connections depending on what metadata the
 
 ```php
 <?php
-$connected = p2p_type( 'posts_pages' )->get_connected( get_queried_object_id(), array(
+$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id(), array(
 	// We're only interested in 'strong' connections
 	'connected_meta' => array( 'type' => 'strong' )
 ) );
@@ -69,7 +69,7 @@ Or you could use the more advanced [meta_query](http://codex.wordpress.org/Class
 
 ```php
 <?php
-$connected = p2p_type( 'posts_pages' )->get_connected( get_queried_object_id(), array(
+$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id(), array(
 	// We're only interested in connections with a count bigger than 5
 	'connected_meta' => array(
 		array(
