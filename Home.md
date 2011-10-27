@@ -8,6 +8,10 @@ Tutorials:
 1. [[Connection information]]
 1. [[Connection ordering]]
 1. [[Looping The Loop]]
+1. [[Using p2p_list_posts()]]
+
+Advanced tutorials:
+
 1. [[Custom admin boxes]]
 
 Reference:
