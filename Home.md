@@ -1,4 +1,4 @@
-Welcome to the Posts 2 Posts plugin wiki! Let's get started.
+Welcome to the [Posts 2 Posts](http://wordpress.org/extend/plugins/posts-to-posts/) plugin wiki! Let's get started.
 
 Tutorials:
 
