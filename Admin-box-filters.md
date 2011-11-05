@@ -24,7 +24,8 @@ Here are the filters which you can use for altering the admin boxes behaviour:
 * `'p2p_connected_args'` - called before querying for posts that are already connected to the current post.
 * `'p2p_new_post_args'` - called before creating a post via the "New" tab.
 
-All of the above filters pass two parameters:
+All of the above filters pass the follwing arguments to the callbacks:
 
 * array `$args` - the current arguments that are being filtered.
 * object `$context` - the current P2P_Connection_Type instance.
+* mixed `$post_id` - the current post we're dealing with (since 0.9.6-alpha)
