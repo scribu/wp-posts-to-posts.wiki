@@ -7,7 +7,7 @@ You can do this with a little bit of PHP:
 ```php
 <?php
 function order_pages_by_title( $args, $context ) {
-	if ( 'page' == $args['post_type'] ) {
+	if ( 'posts_to_pages' == $context->id ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
 	}
