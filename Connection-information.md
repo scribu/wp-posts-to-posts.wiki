@@ -2,9 +2,35 @@ Now that you've mastered the [[basic usage]] of the plugin, let's see what else 
 
 With Posts 2 Posts, it's possible to store arbitrary information _per connection_.
 
-### Defining connection fields
+### Constant connection fields
 
-You define additional fields in the p2p_register_connection_type() call, like so:
+If you want to have more than one connection types between the same types of posts, you add a 'data' arg to p2p_register_connection_type():
+
+```php
+<?php
+p2p_register_connection_type( array(
+	'id' => 'strong_posts_to_pages',
+	'from' => 'post',
+	'to' => 'page',
+ 	'title' => 'Strong Connections',
+	'data' => array( 'type' => 'strong' )
+) );
+```
+
+```php
+<?php
+p2p_register_connection_type( array(
+	'id' => 'weak_posts_to_pages',
+	'from' => 'post',
+	'to' => 'page',
+ 	'title' => 'Weak Connections',
+	'data' => array( 'type' => 'weak' )
+) );
+```
+
+### User-editable connection fields
+
+To allow a user to change the value of a field, you add a 'fields' arg to the p2p_register_connection_type() call, like so:
 
 ```php
 <?php
