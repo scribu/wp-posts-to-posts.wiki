@@ -1,5 +1,3 @@
-**Only for version 0.9.6-alpha or newer.**
-
 An **indeterminate connection type** is one in which at least one post type appears both in the 'from' arg and in the 'to' arg:
 
 ```php
