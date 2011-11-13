@@ -44,7 +44,16 @@ p2p_register_connection_type( array(
 		'type' => array( 
 			'title' => 'Type',
 			'values' => array( 'strong', 'weak' )
-		)
+		),
+		'special' => array(
+			'title' => 'Special',
+			'type' => 'checkbox'
+		),
+		'color' => array(
+			'title' => 'Color',
+			'type' => 'checkbox',
+			'values' => array( 'green', 'yellow', 'blue', 'white' )
+		),
 	)
 ) );
 ```
@@ -53,6 +62,8 @@ Each connection in the box will now have two additional columns:
 
 * a Count column, with a simple text input.
 * a Type column, with a dropdown with two possible values: strong and weak.
+* a Special column, with a single checkbox.
+* a Color column, with several checkboxes.
 
 Ok, now you can input additional connection information, but how do you access it afterwards?
 
