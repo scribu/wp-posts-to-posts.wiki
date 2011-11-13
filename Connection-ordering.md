@@ -5,7 +5,7 @@ Since version 0.9, when [[registering a connection type|Basic usage]], you can s
 		'id' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page',
-		'sortable' => 'order'
+		'sortable' => true
 	) );
 ```
 
