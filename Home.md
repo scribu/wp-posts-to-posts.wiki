@@ -10,16 +10,20 @@ Tutorials:
 1. [[Looping The Loop]]
 1. [[Using p2p_list_posts()]]
 
-Advanced tutorials:
+Advanced customization:
 
-1. [[Query vars]]
 1. [[Admin box filters]]
 1. [[Custom admin boxes]]
+
+Reference:
+
+* [[Data organization]]
+* [[Query vars]]
+* [[Capabilities]]
 
 For developers:
 
 * [Code reference](http://scribu.github.com/wp-posts-to-posts)
-* [[Data organization]]
 * [[Development guide]]
 
 Misc:
