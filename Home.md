@@ -10,8 +10,9 @@ Tutorials:
 1. [[Looping The Loop]]
 1. [[Using p2p_list_posts()]]
 
-Advanced customization:
+Admin box management:
 
+1. [[Admin box display]]
 1. [[Admin box filters]]
 1. [[Custom admin boxes]]
 
