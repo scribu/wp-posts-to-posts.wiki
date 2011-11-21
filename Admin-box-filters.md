@@ -6,8 +6,8 @@ You can do this with a little bit of PHP:
 
 ```php
 <?php
-function order_pages_by_title( $args, $context ) {
-	if ( 'posts_to_pages' == $context->id ) {
+function order_pages_by_title( $args, $ctype ) {
+	if ( 'posts_to_pages' == $ctype->id ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
 	}
