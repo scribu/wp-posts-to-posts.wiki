@@ -22,7 +22,7 @@ Show the admin box on the main column, instead of in the sidebar:
 
 ```
 'admin_box' => array(
-  'show' => 'from',
+  'show' => 'any',
   'context' => 'advanced'
 )
 ```
