@@ -13,7 +13,7 @@ function init_my_connection_type() {
 		'id' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page',
-		'show_ui' => false
+		'admin_box' => false
 	) );
 }
 
