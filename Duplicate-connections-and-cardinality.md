@@ -2,7 +2,7 @@
 
 By default, after you connect post A to post B, post B disappears from the list of candidate posts.
 
-If you want to allow this, just set 'prevent_duplicates' to `false`:
+If you want to be able to create multiple connections between the same posts, just set `'prevent_duplicates'` to `false`:
 
 ```php
 p2p_register_connection_type( array(
