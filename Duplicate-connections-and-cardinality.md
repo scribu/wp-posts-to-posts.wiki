@@ -19,6 +19,7 @@ You can change this, however:
 
 ```php
 p2p_register_connection_type( array(
+  ...
   'from' => 'post',
   'to' => 'page',
   'cardinality' => 'one-to-many'
