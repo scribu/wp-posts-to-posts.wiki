@@ -6,6 +6,7 @@ Tutorials:
 1. [[Related posts]]
 1. [[Reciprocal connections]]
 1. [[Connection information]]
+1. [[Duplicate connections and cardinality]]
 1. [[Connection ordering]]
 1. [[Looping The Loop]]
 1. [[Using p2p_list_posts()]]
