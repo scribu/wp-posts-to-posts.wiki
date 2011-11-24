@@ -1,6 +1,6 @@
 ### Duplicate connections
 
-By default, after you connect post A to post B, post B disapears from the list of candidate posts.
+By default, after you connect post A to post B, post B disappears from the list of candidate posts.
 
 If you want to allow this, just set 'prevent_duplicates' to `false`:
 
