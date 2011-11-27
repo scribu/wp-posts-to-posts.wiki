@@ -4,17 +4,17 @@ The P2P_Connection_Type class doesn't query the database directly. Instead, it p
 
 ### [[Basic usage]]
 ```
-'connected_query' => array(
-  'posts' => 'any', post id or array of post ids
-  'direction' => 'any', 'from' or 'to'
-)
+$query = new WP_Query( array(
+  'connected_type' => 'posts_to_pages',
+  'connected_items' => 'any', post id or array of post ids
+) );
 ```
 
 Shortcuts:
 
-* `'connected' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'any' )`
-* `'connected_to' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'to' )`
-* `'connected_from' => $posts` maps to `'connected_query' => array( 'posts' => $posts, 'direction' => 'from' )`
+* `'connected' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'any'`
+* `'connected_to' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'to'`
+* `'connected_from' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'from'`
 
 ### [[Connection information]]
 
