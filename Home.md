@@ -10,6 +10,7 @@ Tutorials:
 1. [[Connection ordering]]
 1. [[Looping The Loop]]
 1. [[Using p2p_list_posts()]]
+1. [[Posts 2 Users]]
 
 Admin box management:
 
