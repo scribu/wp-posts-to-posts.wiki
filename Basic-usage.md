@@ -36,7 +36,10 @@ The next block of code will display a list of pages that are connected *from* th
 ```php
 <?php
 // Find connected pages
-$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() );
+$connected = new WP_Query( array(
+  'connected_type' => 'posts_to_pages',
+  'connected_items' => get_queried_object_id(),
+) );
 
 // Display connected pages
 if ( $connected->have_posts() ) :
@@ -65,7 +68,10 @@ We can also do the opposite: display posts that connect *to* the current page. T
 ```php
 <?php
 // Find connected posts
-$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() );
+$connected = new WP_Query( array(
+  'connected_type' => 'posts_to_pages',
+  'connected_items' => get_queried_object_id(),
+) );
 
 // Display connected posts
 if ( $connected->have_posts() ) :
