@@ -5,14 +5,9 @@ Here's how you would define such a connection type:
 ```php
 p2p_register_connection_type( array(
     'name' => 'multiple_authors',
-    'from' => array(
-        'object' => 'post',
-        'post_type' => 'article',
-    ),
-    'to' => array(
-        'object' => 'user',
-        'query_vars' => array( 'role' => 'editor' )
-    ),
+    'from' => 'article',
+    'to_object' => 'user',
+    'to_query_vars' => array( 'role' => 'editor' )
 ) );
 ```
 
