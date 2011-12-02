@@ -68,8 +68,9 @@ Finally, it's also possible to filter connections depending on what metadata the
 
 ```php
 <?php
-$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id(), array(
-	// We're only interested in 'strong' connections
+$connected = new WP_Query( array(
+	'connected_type' => 'posts_to_pages',
+	'connected_items' => get_queried_object_id(),
 	'connected_meta' => array( 'type' => 'strong' )
 ) );
 ```
@@ -78,8 +79,9 @@ Or you could use the more advanced [meta_query](http://codex.wordpress.org/Class
 
 ```php
 <?php
-$connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id(), array(
-	// We're only interested in connections with a count bigger than 5
+$connected = new WP_Query( array(
+	'connected_type' => 'posts_to_pages',
+	'connected_items' => get_queried_object_id(),
 	'connected_meta' => array(
 		array(
 			'key' => 'count',
@@ -90,3 +92,5 @@ $connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id(
 	)
 ) );
 ```
+
+This will get all connections which have the 'numeric' field value higher than 5.
