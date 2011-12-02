@@ -2,7 +2,7 @@ Since version 0.9, when [[registering a connection type|Basic usage]], you can s
 
 ```php
 	p2p_register_connection_type( array(
-		'id' => 'posts_to_pages',
+		'name' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page',
 		'sortable' => 'any'

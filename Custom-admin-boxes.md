@@ -10,7 +10,7 @@ add_action( 'add_meta_boxes', 'register_my_meta_box' );
 
 function init_my_connection_type() {
 	p2p_register_connection_type( array(
-		'id' => 'posts_to_pages',
+		'name' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page',
 		'admin_box' => false

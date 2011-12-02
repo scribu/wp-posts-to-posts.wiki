@@ -9,7 +9,7 @@ If you want to have more than one connection types between the same types of pos
 ```php
 <?php
 p2p_register_connection_type( array(
-	'id' => 'strong_posts_to_pages',
+	'name' => 'strong_posts_to_pages',
 	'from' => 'post',
 	'to' => 'page',
  	'title' => 'Strong Connections',
@@ -20,7 +20,7 @@ p2p_register_connection_type( array(
 ```php
 <?php
 p2p_register_connection_type( array(
-	'id' => 'weak_posts_to_pages',
+	'name' => 'weak_posts_to_pages',
 	'from' => 'post',
 	'to' => 'page',
  	'title' => 'Weak Connections',
@@ -35,7 +35,7 @@ To allow a user to change the value of a field, you add a 'fields' arg to the p2
 ```php
 <?php
 p2p_register_connection_type( array(
-	'id' => 'posts_to_pages',
+	'name' => 'posts_to_pages',
 	'from' => 'post',
 	'to' => 'page',
  

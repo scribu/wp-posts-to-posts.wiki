@@ -28,7 +28,7 @@ All connections will show up in a single box and you can use `get_connected()` a
 
 ```php
 p2p_register_connection_type( array( 
-	'id' => 'employee_manager',
+	'name' => 'employee_manager',
 	'from' => 'employee',
 	'to' => 'employee',
 	'cardinality' => 'one-to-many',
