@@ -1,16 +1,19 @@
 Welcome to the [Posts 2 Posts](http://wordpress.org/extend/plugins/posts-to-posts/) plugin wiki! Let's get started.
 
-Tutorials:
+Connection types:
 
 1. [[Basic usage]]
-1. [[Related posts]]
 1. [[Reciprocal connections]]
 1. [[Connection information]]
 1. [[Duplicate connections and cardinality]]
 1. [[Connection ordering]]
+1. [[Posts 2 Users]]
+
+Utilities:
+
+1. [[Related posts]]
 1. [[Looping The Loop]]
 1. [[Using p2p_list_posts()]]
-1. [[Posts 2 Users]]
 
 Admin box management:
 
