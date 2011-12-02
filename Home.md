@@ -11,9 +11,9 @@ Connection types:
 
 Utilities:
 
-1. [[Related posts]]
-1. [[Looping The Loop]]
-1. [[Using p2p_list_posts()]]
+* [[Related posts]]
+* [[Looping The Loop]]
+* [[Using p2p_list_posts()]]
 
 Admin box management:
 
