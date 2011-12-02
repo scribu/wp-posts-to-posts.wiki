@@ -14,7 +14,7 @@ function my_connection_types() {
 		return;
 
 	p2p_register_connection_type( array(
-		'id' => 'posts_to_pages',
+		'name' => 'posts_to_pages',
 		'from' => 'post',
 		'to' => 'page'
 	) );
