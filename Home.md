@@ -15,11 +15,12 @@ Utilities:
 * [[Looping The Loop]]
 * [[Using p2p_list_posts()]]
 
-Admin box management:
+Admin UI:
 
 1. [[Admin box display]]
 1. [[Admin box filters]]
 1. [[Custom admin boxes]]
+1. [[Admin column display]]
 
 Reference:
 
