@@ -1,6 +1,10 @@
-Some other plugins that do manual post connections (in alphabetical order):
+Posts-to-posts:
 
 * [Custom Post Relationships](http://wordpress.org/extend/plugins/custom-post-relationships/)
 * [Microkid's Related Posts](http://wordpress.org/extend/plugins/microkids-related-posts/)
 * [Relation Post Types](http://wordpress.org/extend/plugins/relation-post-types/)
 * [ZigConnect](http://wordpress.org/extend/plugins/zigconnect/)
+
+Posts-to-users:
+
+* [Co-Authors Plus](http://wordpress.org/extend/plugins/co-authors-plus/)
