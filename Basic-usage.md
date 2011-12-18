@@ -91,4 +91,4 @@ endif;
 ?>
 ```
 
-You can see the code is almost identical.
+You can see the code is almost identical. The only difference is that we replaced 'Related pages' with 'Related posts'.
