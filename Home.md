@@ -14,6 +14,7 @@ Utilities:
 * [[Related posts]]
 * [[Looping The Loop]]
 * [[Using p2p_list_posts()]]
+* [[Creating connections programatically]]
 
 Admin UI:
 
