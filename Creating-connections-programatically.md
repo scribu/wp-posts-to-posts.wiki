@@ -22,4 +22,4 @@ p2p_create_connection( 'YOUR_CONNECTION_TYPE', array(
 ) );
 ```
 
-This is a very simple wrapper; it doesn't even check if the connection type is registered. Use with caution.
+"low-level" means that it doesn't do any logic checks; it doesn't even check if the connection type is registered. Use with caution.
