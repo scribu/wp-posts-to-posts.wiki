@@ -8,3 +8,7 @@ Posts-to-posts:
 Posts-to-users:
 
 * [Co-Authors Plus](http://wordpress.org/extend/plugins/co-authors-plus/)
+
+Series:
+
+* [Organize Series](http://wordpress.org/extend/plugins/organize-series/)
