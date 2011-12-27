@@ -11,7 +11,7 @@ p2p_register_connection_type( array(
 ) );
 ```
 
-You can leave out the `'query_vars' => array( 'role' => 'editor' )` line, in which case all users can be connected.
+You can leave out the `'to_query_vars' => array( 'role' => 'editor' )` line, in which case all users can be connected.
 
 To get a list of users connected to a certain post, you can write:
 
