@@ -17,7 +17,7 @@ p2p_register_connection_type( array(
 	'to' => 'person',
 	'reciprocal' => true,
 	'title' => 'Friends with'
-);
+) );
 ```
 
 `'reciprocal' => true` simply means that the direction is not important; it's always set to 'any'.
