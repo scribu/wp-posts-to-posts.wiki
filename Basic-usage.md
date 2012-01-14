@@ -19,7 +19,7 @@ function my_connection_types() {
 		'to' => 'page'
 	) );
 }
-add_action( 'init', 'my_connection_types', 100 );
+add_action( 'wp_loaded', 'my_connection_types' );
 ?>
 ```
 
