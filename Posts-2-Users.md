@@ -6,7 +6,7 @@ Here's how you would define such a connection type:
 p2p_register_connection_type( array(
     'name' => 'multiple_authors',
     'from' => 'article',
-    'to_object' => 'user',
+    'to' => 'user',
     'to_query_vars' => array( 'role' => 'editor' )
 ) );
 ```
