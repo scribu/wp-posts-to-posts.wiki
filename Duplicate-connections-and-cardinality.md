@@ -13,7 +13,7 @@ p2p_register_connection_type( array(
 
 ### Cardinality
 
-The default cardinality is many-to-many. This means that post A can connect to many other posts.
+The default cardinality is many-to-many. This means that a post can connect to *many* other pages and a page can connect to *many* other posts.
 
 You can change this, however:
 
@@ -26,4 +26,4 @@ p2p_register_connection_type( array(
 ) );
 ```
 
-Now, a post can have only one page connected to it.
+Now, a post can still connect to *many* other pages, but a page can connect to only *one* post.
