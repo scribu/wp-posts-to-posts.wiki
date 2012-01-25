@@ -38,6 +38,6 @@ The plugin comes with a few unit tests.
 
 1. Install [PHPUnit](https://github.com/sebastianbergmann/phpunit/).
 2. Install the WP testing suite: https://github.com/nb/wordpress-tests
-3. Run `./bin/test /path-to-wp-tests-dir/`
+3. Run `./bin/test /path-to-nb-wordpress-tests-dir/`
 
 PS: For testing to work, scbFramework needs to be loaded as an mu-plugin, using [scb-load.php](http://plugins.trac.wordpress.org/browser/scb-framework/trunk/scb-load.php).
