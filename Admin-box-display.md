@@ -27,7 +27,7 @@ Show the admin box on the main column, instead of in the sidebar:
 )
 ```
 
-### Customizing the labels
+### Customising the labels
 
 By default, P2P will use the labels that the custom post type has. If you want to overwrite them, you can use the 'from_labels' and 'to_labels' parameters, like so:
 
