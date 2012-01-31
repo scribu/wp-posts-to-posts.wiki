@@ -26,3 +26,26 @@ Show the admin box on the main column, instead of in the sidebar:
   'context' => 'advanced'
 )
 ```
+
+### Customizing the labels
+
+By default, P2P will use the labels that the custom post type has. If you want to overwrite them, you can use the 'from_labels' and 'to_labels' parameters, like so:
+
+```php
+p2p_register_connection_type( array(
+  'name' => 'users_to_stuff',
+  'from' => 'user',
+  'to' => array( 'car', 'house' ),
+  'title' => array( 'from' => __( 'People', 'my-textdomain' ), 'to' => __( 'Items', 'my-textdomain' ) ),
+  'from_labels' => array(
+      'singular_name' => __( 'Person', 'my-textdomain' ),
+      'search_items' => __( 'Search people', 'my-textdomain' ),
+      'not_found' => __( 'No people found.', 'my-textdomain' ),
+  ),
+  'to_labels' => array(
+      'singular_name' => __( 'Item', 'my-textdomain' ),
+      'search_items' => __( 'Search items', 'my-textdomain' ),
+      'not_found' => __( 'No items found.', 'my-textdomain' ),
+  ),
+) );
+```
