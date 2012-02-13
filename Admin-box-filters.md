@@ -28,4 +28,4 @@ All of the above filters pass the follwing arguments to the callbacks:
 
 * array `$args` - the current arguments that are being filtered.
 * object `$context` - the current P2P_Connection_Type instance.
-* mixed `$post_id` - the current post we're dealing with (since 0.9.6-alpha)
+* mixed `$post_id` - the current post we're dealing with
