@@ -39,6 +39,7 @@ The next block of code will display a list of pages that are connected *from* th
 $connected = new WP_Query( array(
   'connected_type' => 'posts_to_pages',
   'connected_items' => get_queried_object_id(),
+  'nopaging' => true,
 ) );
 
 // Display connected pages
@@ -71,6 +72,7 @@ We can also do the opposite: display posts that connect *to* the current page. T
 $connected = new WP_Query( array(
   'connected_type' => 'posts_to_pages',
   'connected_items' => get_queried_object_id(),
+  'nopaging' => true,
 ) );
 
 // Display connected posts
