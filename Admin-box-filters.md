@@ -6,7 +6,7 @@ You can do this with a little bit of PHP:
 
 ```php
 <?php
-function order_pages_by_title( $args, $ctype ) {
+function order_pages_by_title( $args, $ctype, $post_id ) {
 	if ( 'posts_to_pages' == $ctype->name ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
@@ -15,7 +15,7 @@ function order_pages_by_title( $args, $ctype ) {
 	return $args;
 }
 
-add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 2 );
+add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 ```
 
 Here are the filters which you can use for altering the admin boxes behaviour:
