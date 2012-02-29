@@ -1,7 +1,8 @@
 An **indeterminate connection type** is one in which at least one post type appears both in the 'from' arg and in the 'to' arg:
 
 ```php
-p2p_register_connection_type( array( 
+p2p_register_connection_type( array(
+	'name' => 'posts_to_posts',
 	'from' => 'post',
 	'to' => 'post'
 ) );
