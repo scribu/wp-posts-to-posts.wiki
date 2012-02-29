@@ -3,7 +3,7 @@ An **indeterminate connection type** is one in which at least one post type appe
 ```php
 p2p_register_connection_type( array( 
 	'from' => 'post',
-	'to' => array( 'post', 'page' )
+	'to' => 'post'
 ) );
 ```
 
