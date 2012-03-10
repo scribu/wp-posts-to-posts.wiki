@@ -1,6 +1,4 @@
-Do not use these query vars unless you really know what you're doing. Use [[get_connected()|Basic usage]] instead.
-
-The P2P_Connection_Type class doesn't query the database directly. Instead, it passes custom query vars to WP_Query, which are then handled by the P2P_Query class:
+Here is a list of all the arguments that you can pass to `WP_Query` or to `get_users()`, to get a list of connected items:
 
 ### 'connected_type'
 
