@@ -2,13 +2,24 @@ Do not use these query vars unless you really know what you're doing. Use [[get_
 
 The P2P_Connection_Type class doesn't query the database directly. Instead, it passes custom query vars to WP_Query, which are then handled by the P2P_Query class:
 
-### [[Basic usage]]
-```
-$query = new WP_Query( array(
-  'connected_type' => 'posts_to_pages',
-  'connected_items' => 'any', post id or array of post ids
-) );
-```
+### 'connected_type'
+
+* `'connected_type' => 'posts_to_pages'`
+* `'connected_type' => array( 'posts_to_pages', 'pages_to_pages' )`
+
+### 'connected_items'
+
+* `'connected_items' => $post_id`
+* `'connected_items' => array( $post_id_1, $post_id_2, ... )`
+* `'connected_items' => 'any'`
+
+### 'connected_direction'
+
+Optional, inferred from `'connected_type'` + `'connected_items'`
+
+* `'connected_direction' => 'from'`
+* `'connected_direction' => 'to'`
+* `'connected_direction' => 'any'`
 
 Shortcuts:
 
@@ -16,7 +27,7 @@ Shortcuts:
 * `'connected_to' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'to'`
 * `'connected_from' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'from'`
 
-### [[Connection information]]
+### 'connected_meta'
 
 ```
 'connected_meta' => array(
@@ -45,3 +56,5 @@ The second syntax is the same as for 'meta_query': http://codex.wordpress.org/Cl
 'connected_order' => 'asc' or 'desc'
 'connected_order_num' => true or false
 ```
+
+When the connection type has `'sortable' => true`, the orderby arguments are automatically set.
