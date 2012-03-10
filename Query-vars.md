@@ -13,7 +13,7 @@ Here is a list of all the arguments that you can pass to `WP_Query` or to `get_u
 
 ### 'connected_direction'
 
-Optional, inferred from `'connected_type'` + `'connected_items'`
+Optional, inferred from `'connected_type'` + `'connected_items'`.
 
 * `'connected_direction' => 'from'`
 * `'connected_direction' => 'to'`
@@ -25,7 +25,7 @@ Shortcuts:
 * `'connected_to' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'to'`
 * `'connected_from' => $posts` maps to `'connected_items' => $posts, 'connected_direction' => 'from'`
 
-### 'connected_meta'
+### [[Connection information]]
 
 ```
 'connected_meta' => array(
@@ -55,4 +55,4 @@ The second syntax is the same as for 'meta_query': http://codex.wordpress.org/Cl
 'connected_order_num' => true or false
 ```
 
-When the connection type has `'sortable' => true`, the orderby arguments are automatically set.
+When the connection type has `'sortable' => true`, the order arguments are automatically set.
