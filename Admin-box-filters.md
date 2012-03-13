@@ -18,6 +18,23 @@ function order_pages_by_title( $args, $ctype, $post_id ) {
 add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 ```
 
+### Only show top level pages
+
+Or perhaps you'd like to only show top level pages in the admin box:
+
+```php
+<?php
+function order_pages_by_title( $args, $ctype, $post_id ) {
+	if ( 'posts_to_pages' == $ctype->name ) {
+		$args['post_parent'] = '0';
+	}
+
+	return $args;
+}
+
+add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
+```
+
 Here are the filters which you can use for altering the admin boxes behaviour:
 
 * `'p2p_connectable_args'` - called before querying for posts that the user can connect to the current post.
