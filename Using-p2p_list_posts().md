@@ -34,3 +34,16 @@ p2p_list_posts( $connected, array(
 ) );
 ?>
 ```
+
+You can also use `separator` instead of `before_item` and `after_item`:
+
+```php
+<?php
+p2p_list_posts( $connected, array(
+	'before_list' => '<h3>Related posts</h3><p>',
+	'after_list'  => '</p>',
+	'separator'   => ', ',
+) );
+?>
+```
+_(note that if `separator` is defined, then `before_item` and `after_item` are unnecessary and will be ignored regardless of their presence)_
