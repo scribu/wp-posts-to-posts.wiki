@@ -94,3 +94,21 @@ endif;
 ```
 
 You can see the code is almost identical. The only difference is that we replaced 'Related pages' with 'Related posts'.
+
+### Using get_posts
+
+The above methods can be applied using the get_posts function, with one extra requirement - setting the option 'suppress_filters' to false. This is because the default get_posts setting for this is true, although using WP_Query the default is false. 
+
+E.g.
+
+```php
+<?php
+// Find connected posts
+$connected = get_posts( array(
+  'connected_type' => 'posts_to_pages',
+  'connected_items' => get_queried_object_id(),
+  'nopaging' => true,
+  'supress_filters' => true
+) );
+
+```
