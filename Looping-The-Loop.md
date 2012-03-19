@@ -55,3 +55,34 @@ p2p_type( 'posts_to_pages' )->each_connected( $wp_query );
 `p2p_type( 'posts_to_pages' )->each_connected()` runs a single query, which is much more efficient.
 
 The only other difference is that instead of looping over `$connected`, we loop over `$post->connected`.
+
+### Using each_connected() multiple times
+
+You can use each_connected() on custom queries and multiple times on the same query:
+
+```php
+<?php
+$my_query = new WP_Query( array(
+  'post_type' => 'movie'
+) );
+
+p2p_type( 'movies_to_actors' )->each_connected( $my_query, array(), 'actors' );
+
+p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'locations' );
+
+<?php while ( $my_query->have_posts() ) : $my_query->the_post(); ?>
+
+	<?php the_title(); ?>
+
+	<?php
+		// Display connected actors
+		echo '<p>Actors:</p>';
+		p2p_list_posts( $post->actors );
+
+		// Display connected locations
+		echo '<p>Filming locations:</p>';
+		p2p_list_posts( $post->locations );
+	?>
+
+<?php endwhile; ?>
+```
