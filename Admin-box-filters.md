@@ -44,5 +44,5 @@ Here are the filters which you can use for altering the admin boxes behaviour:
 All of the above filters pass the follwing arguments to the callbacks:
 
 * array `$args` - the current arguments that are being filtered.
-* object `$context` - the current P2P_Connection_Type instance.
+* object `$ctype` - the current P2P_Connection_Type instance.
 * mixed `$post_id` - the current post we're dealing with
