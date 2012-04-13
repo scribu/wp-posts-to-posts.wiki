@@ -1,0 +1,42 @@
+### Widgets and shortcodes
+
+You can control the output of widgets and shortcodes with a pair of similar hooks. Here's an example of how you can make widgets and shortcodes use template files from your theme:
+
+```php
+<?php
+
+add_filter( 'p2p_widget_html', 'my_p2p_template_handling', 10, 3 );
+add_filter( 'p2p_shortcode_html', 'my_p2p_template_handling', 10, 3 );
+
+function my_p2p_template_handling( $html, $connected, $ctype ) {
+	$template = locate_template( 'p2p-list-' . $ctype->name . '.php' );
+
+	if ( !$template )
+		return $html;
+
+	ob_start();
+
+	$_post = $GLOBALS['post'];
+
+	foreach ( $connected->items as $item ) {
+		$GLOBALS['post'] = $item;
+
+		load_template( $template, false );
+	}
+
+	$GLOBALS['post'] = $_post;
+
+	return ob_get_clean();
+}
+```
+
+Now, say you have a `posts_to_pages` connection type and you've set up a widget for it. If you create a `p2p-list-posts_to_pages.php` file in your theme, the widget will load that file to render the list of connected items.
+
+Here's what that file might look like:
+
+```html
+<div>
+  <?php the_post_thumbnail(); ?>
+  <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+</div>
+```
