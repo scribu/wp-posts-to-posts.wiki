@@ -37,3 +37,4 @@ For developers:
 Misc:
 
 * [P2P-WPML](https://github.com/cubica/p2p-wpml) - integration with WPML
+* [P2P-Core](https://github.com/AppThemes/wp-posts-to-posts-core) - core API for bundling with themes
