@@ -53,7 +53,7 @@ All of the above filters pass the follwing arguments to the callbacks:
 
 ```php
 <?php
-function filter_box_page_template( $show, $post, $ctype ) {
+function restrict_p2p_box_display( $show, $post, $ctype ) {
 	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
 		return ( 'YOUR-TEMPLATE.php' == $post->page_template );
 	}
@@ -61,5 +61,5 @@ function filter_box_page_template( $show, $post, $ctype ) {
 	return $show;
 }
 
-add_filter( 'p2p_admin_box_show', 'filter_box_page_template', 10, 3 );
+add_filter( 'p2p_admin_box_show', 'restrict_p2p_box_display', 10, 3 );
 ```
