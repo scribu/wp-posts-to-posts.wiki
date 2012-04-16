@@ -46,3 +46,20 @@ All of the above filters pass the follwing arguments to the callbacks:
 * array `$args` - the current arguments that are being filtered.
 * object `$ctype` - the current P2P_Connection_Type instance.
 * mixed `$post_id` - the current post we're dealing with
+
+### Show the box only for pages with a certain template
+
+**introduced in 1.3-alpha2**
+
+```php
+<?php
+function filter_box_page_template( $show, $post, $ctype ) {
+	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
+		return ( 'YOUR-TEMPLATE.php' == $post->page_template );
+	}
+
+	return $show;
+}
+
+add_filter( 'p2p_admin_box_show', 'filter_box_page_template', 10, 3 );
+```
