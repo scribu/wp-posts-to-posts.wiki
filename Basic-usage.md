@@ -108,7 +108,7 @@ $connected = get_posts( array(
   'connected_type' => 'posts_to_pages',
   'connected_items' => get_queried_object_id(),
   'nopaging' => true,
-  'supress_filters' => false
+  'suppress_filters' => false
 ) );
 ```
 
