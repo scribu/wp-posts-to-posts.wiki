@@ -14,12 +14,12 @@ You can now work on the PHP and CSS files.
 
 Don't modify `admin/box.js` directly. Instead:
 
-- [Install node.js](https://gist.github.com/579814) and [npm](http://npmjs.org/).
+- [Install node.js](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager) and [npm](http://npmjs.org/).
 
-- Install [Coco](https://github.com/satyr/coco):
+- Install [CoffeeScript](http://coffeescript.org):
 
 ```
-npm install coco -g
+npm install -g coffee-script
 ```
 
 To generate the `admin/box.js` file, run:
