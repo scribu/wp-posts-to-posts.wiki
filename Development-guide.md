@@ -22,7 +22,7 @@ Don't modify `admin/box.js` directly. Instead:
 npm install -g coffee-script
 ```
 
-and edit the `admin/admin.coffee` file. To compile it, run:
+and edit the `admin/box.coffee` file. To compile it, run:
 
 ```
 coffee -c admin
