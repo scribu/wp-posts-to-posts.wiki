@@ -25,12 +25,8 @@ npm install -g coffee-script
 To generate the `admin/box.js` file, run:
 
 ```
-./bin/coco-watch
+coffee -c admin
 ```
-
-It will continue to run and recompile if you make changes to the `admin/box.co` file.
-
-To stop it, press Ctrl + C.
 
 ### Testing
 
