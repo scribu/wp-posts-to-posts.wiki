@@ -7,7 +7,7 @@ You can do this with a little bit of PHP:
 ```php
 <?php
 function order_pages_by_title( $args, $ctype, $post_id ) {
-	if ( 'posts_to_pages' == $ctype->name ) {
+	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
 	}
@@ -25,7 +25,7 @@ By default, when you create a page directly from the P2P admin box, it's status 
 ```php
 <?php
 function p2p_published_by_default( $args, $ctype ) {
-	if ( 'posts_to_pages' == $ctype->name ) {
+	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
 		$args['post_status'] = 'publish';
 	}
 
