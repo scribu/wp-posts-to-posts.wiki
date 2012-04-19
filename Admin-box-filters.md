@@ -18,21 +18,21 @@ function order_pages_by_title( $args, $ctype, $post_id ) {
 add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 ```
 
-### Only show top level pages
+### Create published pages
 
-Or perhaps you'd like to only show top level pages in the admin box:
+By default, when you create a page directly from the P2P admin box, it's status will be 'draft'. If you want it to be published immediately, you can do something like this:
 
 ```php
 <?php
-function order_pages_by_title( $args, $ctype, $post_id ) {
+function p2p_published_by_default( $args, $ctype ) {
 	if ( 'posts_to_pages' == $ctype->name ) {
-		$args['post_parent'] = '0';
+		$args['post_status'] = 'publish';
 	}
 
 	return $args;
 }
 
-add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
+add_filter( 'p2p_new_post_args', 'p2p_published_by_default', 10, 2 );
 ```
 
 Here are the filters which you can use for altering the admin boxes behaviour:
