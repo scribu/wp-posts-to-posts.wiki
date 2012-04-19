@@ -5,8 +5,6 @@ It accepts either a WP_Query instance or a plain array of posts.
 Here's how we could rewrite the [[Basic usage]] example:
 
 ```php
-<?php $connected = p2p_type( 'posts_to_pages' )->get_connected( get_queried_object_id() ); ?>
-
 <?php p2p_list_posts( $connected, 'before_list=<h3>Related posts</h3><ul>' ); ?>
 ```
 
