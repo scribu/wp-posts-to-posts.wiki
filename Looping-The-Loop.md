@@ -86,3 +86,25 @@ p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'location
 
 <?php endwhile; ?>
 ```
+
+### Further nesting
+
+Since P2P _1.3-alpha3_, you can use `each_connected()` with an array of post objects as well:
+
+```
+<?php
+...
+
+p2p_type( 'movies_to_actors' )->each_connected( $my_query, array(), 'actors' );
+
+while ( $my_query->have_posts() ) : $my_query->the_post();
+
+  $third_level = p2p_type( 'actors_to_producers' )->each_connected( $post->actors, array(), 'producers' );
+
+  foreach ( $post->actors as $actor ) {
+    echo '<h3>Connected Producers</h3>';
+    p2p_list( $actor->producers );
+  }
+
+endwhile;
+```
