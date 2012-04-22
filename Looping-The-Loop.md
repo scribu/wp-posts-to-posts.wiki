@@ -93,7 +93,9 @@ Since P2P _1.3-alpha3_, you can use `each_connected()` with an array of post obj
 
 ```
 <?php
-...
+$my_query = new WP_Query( array(
+  'post_type' => 'movie'
+) );
 
 p2p_type( 'movies_to_actors' )->each_connected( $my_query, array(), 'actors' );
 
