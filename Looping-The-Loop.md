@@ -99,12 +99,12 @@ p2p_type( 'movies_to_actors' )->each_connected( $my_query, array(), 'actors' );
 
 while ( $my_query->have_posts() ) : $my_query->the_post();
 
-  $third_level = p2p_type( 'actors_to_producers' )->each_connected( $post->actors, array(), 'producers' );
+	$third_level = p2p_type( 'actors_to_producers' )->each_connected( $post->actors, array(), 'producers' );
 
-  foreach ( $post->actors as $actor ) {
-    echo '<h3>Connected Producers</h3>';
-    p2p_list( $actor->producers );
-  }
+	foreach ( $post->actors as $actor ) {
+		echo '<h3>Connected Producers</h3>';
+		p2p_list_posts( $actor->producers );
+	}
 
 endwhile;
 ```
