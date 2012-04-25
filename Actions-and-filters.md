@@ -39,3 +39,5 @@ Here's what that file might look like:
   <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
 </div>
 ```
+
+The same will happen if you use a shortcode, such as `[p2p_connected type=posts_to_pages mode=ul]`.
