@@ -4,12 +4,11 @@ You can control the output of widgets and shortcodes with a pair of similar hook
 
 ```php
 <?php
+add_filter( 'p2p_widget_html', 'my_p2p_template_handling', 10, 4 );
+add_filter( 'p2p_shortcode_html', 'my_p2p_template_handling', 10, 4 );
 
-add_filter( 'p2p_widget_html', 'my_p2p_template_handling', 10, 3 );
-add_filter( 'p2p_shortcode_html', 'my_p2p_template_handling', 10, 3 );
-
-function my_p2p_template_handling( $html, $connected, $ctype ) {
-	$template = locate_template( 'p2p-list-' . $ctype->name . '.php' );
+function my_p2p_template_handling( $html, $connected, $ctype, $mode ) {
+	$template = locate_template( "p2p-{$mode}-{$ctype->name}.php" );
 
 	if ( !$template )
 		return $html;
@@ -30,7 +29,7 @@ function my_p2p_template_handling( $html, $connected, $ctype ) {
 }
 ```
 
-Now, say you have a `posts_to_pages` connection type and you've set up a widget for it. If you create a `p2p-list-posts_to_pages.php` file in your theme, the widget will load that file to render the list of connected items.
+Now, say you have a `posts_to_pages` connection type and you've set up a widget for it. If you create a `p2p-ul-posts_to_pages.php` file in your theme, the widget will load that file to render the list of connected items.
 
 Here's what that file might look like:
 
