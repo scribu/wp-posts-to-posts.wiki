@@ -38,7 +38,7 @@ The next block of code will display a list of pages that are connected *from* th
 // Find connected pages
 $connected = new WP_Query( array(
   'connected_type' => 'posts_to_pages',
-  'connected_items' => get_queried_object_id(),
+  'connected_items' => get_queried_object(),
   'nopaging' => true,
 ) );
 
@@ -60,7 +60,7 @@ endif;
 ?>
 ```
 
-Note that `get_queried_object_id()` will only work when viewing a single post. When viewing a category archive, for example, it will return the category id, which Posts 2 Posts won't know how to handle.
+Note that `get_queried_object()` will only work when viewing a single post. When viewing a category archive, for example, it will return the category, which Posts 2 Posts won't know how to handle.
 
 ### Displaying connected posts
 
@@ -71,7 +71,7 @@ We can also do the opposite: display posts that connect *to* the current page. T
 // Find connected posts
 $connected = new WP_Query( array(
   'connected_type' => 'posts_to_pages',
-  'connected_items' => get_queried_object_id(),
+  'connected_items' => get_queried_object(),
   'nopaging' => true,
 ) );
 
@@ -106,7 +106,7 @@ E.g.
 // Find connected posts
 $connected = get_posts( array(
   'connected_type' => 'posts_to_pages',
-  'connected_items' => get_queried_object_id(),
+  'connected_items' => get_queried_object(),
   'nopaging' => true,
   'suppress_filters' => false
 ) );

@@ -72,7 +72,7 @@ Finally, it's also possible to filter connections depending on what metadata the
 <?php
 $connected = new WP_Query( array(
 	'connected_type' => 'posts_to_pages',
-	'connected_items' => get_queried_object_id(),
+	'connected_items' => get_queried_object(),
 	'connected_meta' => array( 'type' => 'strong' )
 ) );
 ```
@@ -83,7 +83,7 @@ Or you could use the more advanced [meta_query](http://codex.wordpress.org/Class
 <?php
 $connected = new WP_Query( array(
 	'connected_type' => 'posts_to_pages',
-	'connected_items' => get_queried_object_id(),
+	'connected_items' => get_queried_object(),
 	'connected_meta' => array(
 		array(
 			'key' => 'count',

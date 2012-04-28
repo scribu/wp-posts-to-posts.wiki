@@ -11,7 +11,7 @@ You could just copy the code you used for a single post:
 
 	<?php
 		// Find connected pages
-		$connected = p2p_type( 'posts_to_pages' )->get_connected( $post->ID );
+		$connected = p2p_type( 'posts_to_pages' )->get_connected( $post );
 
 		// Display connected pages
 		echo '<p>Related pages:</p>';
@@ -21,7 +21,7 @@ You could just copy the code you used for a single post:
 <?php endwhile; ?>
 ```
 
-The only change I made was replacing `get_queried_object_id()` with `$post->ID`.
+The only change I made was replacing `get_queried_object()` with `$post`.
 
 This will work as expected, but you're making at least one additional SQL query for each post. If you have 10 or 20 posts per page, that's a lot of extra queries!
 
