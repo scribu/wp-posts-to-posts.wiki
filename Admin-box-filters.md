@@ -49,8 +49,6 @@ All of the above filters pass the follwing arguments to the callbacks:
 
 ### Show the box only for pages with a certain template
 
-(**introduced in 1.3-alpha2**)
-
 ```php
 <?php
 function restrict_p2p_box_display( $show, $post, $ctype ) {
