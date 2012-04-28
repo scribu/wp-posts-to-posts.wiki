@@ -19,9 +19,13 @@ Utilities:
 Admin UI:
 
 1. [[Admin box display]]
-1. [[Admin box filters]]
 1. [[Custom admin boxes]]
 1. [[Admin column display]]
+
+Extensibility:
+
+1. [[Widget and shortcode filters|Actions and filters]]
+1. [[Admin box filters]]
 
 Reference:
 
