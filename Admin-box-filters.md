@@ -51,7 +51,7 @@ All of the above filters pass the follwing arguments to the callbacks:
 
 ```php
 <?php
-function restrict_p2p_box_display( $show, $post, $ctype ) {
+function restrict_p2p_box_display( $show, $ctype, $post ) {
 	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
 		return ( 'YOUR-TEMPLATE.php' == $post->page_template );
 	}
