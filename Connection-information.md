@@ -39,9 +39,35 @@ Each connection in the box will now have four additional columns:
 * a Special column, with a single checkbox.
 * a Color column, with several checkboxes.
 
-Ok, now you can input additional connection information, but how do you access it afterwards?
+#### Dynamic default values
+
+**(since 1.3.1-alpha)**
+
+The 'default' key allows you to pre-fill a field with a static value. But what if you wanted for example to fill it with the excerpt of one of the posts? Instead of a static value, you can pass a callback:
+
+```php
+<?php
+
+p2p_register_connection_type( array(
+	...
+
+	'fields' => array(
+		'blurb' => array(
+			'title' => 'Post Blurb',
+			'type' => 'textarea',
+			'default_cb' => 'my_get_blurb',
+		),
+	)
+) );
+
+function my_get_blurb( $connection ) {
+  return get_the_excerpt( $connection->p2p_to );
+}
+```
 
 ### Accessing connection information
+
+Ok, now you can input additional connection information, but how do you access it afterwards?
 
 To display connection information, you use the connection id, which can be found in the `$post` variable as the `p2p_id` property:
 
