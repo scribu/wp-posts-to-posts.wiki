@@ -89,7 +89,7 @@ p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'location
 
 ### Further nesting
 
-Since P2P _1.3-alpha3_, you can use `each_connected()` with an array of post objects as well:
+Since P2P 1.3, you can use `each_connected()` with an array of post objects as well:
 
 ```
 <?php
