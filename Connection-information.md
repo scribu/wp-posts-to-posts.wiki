@@ -61,7 +61,7 @@ p2p_register_connection_type( array(
 ) );
 
 function my_get_blurb( $connection ) {
-  return get_the_excerpt( $connection->p2p_to );
+	return get_the_excerpt( $connection->p2p_to );
 }
 ```
 
