@@ -15,7 +15,14 @@ You could just copy the code you used for a single post:
 
 		// Display connected pages
 		echo '<p>Related pages:</p>';
-		p2p_list_posts( $connected );
+
+		while ( $connected->have_posts() ) : $connected->the_post();
+			the_title();
+
+			...
+		endwhile;
+
+		wp_reset_postdata(); // set $post back to original post
 	?>
 
 <?php endwhile; ?>
@@ -46,7 +53,14 @@ p2p_type( 'posts_to_pages' )->each_connected( $wp_query );
 	<?php
 		// Display connected pages
 		echo '<p>Related pages:</p>';
-		p2p_list_posts( $post->connected );		
+
+		foreach ( $post->connected as $post ) : setup_postdata( $post );
+			the_title();
+
+			...
+		endforeach;
+
+		wp_reset_postdata(); // set $post back to original post
 	?>
 
 <?php endwhile; ?>
@@ -77,11 +91,23 @@ p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'location
 	<?php
 		// Display connected actors
 		echo '<p>Actors:</p>';
-		p2p_list_posts( $post->actors );
+		foreach ( $post->actors as $post ) : setup_postdata( $post );
+			the_title();
+
+			...
+		endforeach;
+
+		wp_reset_postdata(); // set $post back to original post
 
 		// Display connected locations
 		echo '<p>Filming locations:</p>';
-		p2p_list_posts( $post->locations );
+		foreach ( $post->locations as $post ) : setup_postdata( $post );
+			the_title();
+
+			...
+		endforeach;
+
+		wp_reset_postdata();
 	?>
 
 <?php endwhile; ?>
@@ -104,10 +130,16 @@ while ( $my_query->have_posts() ) : $my_query->the_post();
 	// Another level of nesting
 	p2p_type( 'actors_to_producers' )->each_connected( $post->actors, array(), 'producers' );
 
-	foreach ( $post->actors as $actor ) {
+	foreach ( $post->actors as $post ) : setup_postdata( $post );
 		echo '<h3>Connected Producers</h3>';
-		p2p_list_posts( $actor->producers );
-	}
 
+		foreach ( $post->producers as $post ) : setup_postdata( $post );
+			the_title();
+
+			...
+		endforeach;
+	endforeach;
+
+	wp_reset_postdata();
 endwhile;
 ```
