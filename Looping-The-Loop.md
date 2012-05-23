@@ -97,7 +97,7 @@ p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'location
 			...
 		endforeach;
 
-		wp_reset_postdata(); // set $post back to original post
+		wp_reset_postdata();
 
 		// Display connected locations
 		echo '<p>Filming locations:</p>';
