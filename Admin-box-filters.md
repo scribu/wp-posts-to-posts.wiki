@@ -19,7 +19,7 @@ function order_pages_by_title( $args, $ctype, $post_id ) {
 add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 ```
 
-Note that since we check the direction, only pages will be affected by this change.
+Note that, since we check the direction, only pages will be affected by this change.
 
 ### Create published pages
 
