@@ -1,13 +1,14 @@
 ### Ordering pages alphabetically
 
-When creating connections, say you want to display the candidate pages alphabetically instead of chronologically.
+Given the ['posts_to_pages'](https://github.com/scribu/wp-posts-to-posts/wiki/Basic-usage) connection type,
+say you want to display the candidate pages alphabetically instead of chronologically when creating connections.
 
 You can do this with a little bit of PHP:
 
 ```php
 <?php
 function order_pages_by_title( $args, $ctype, $post_id ) {
-	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
+	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->direction ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
 	}
