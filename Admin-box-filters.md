@@ -19,6 +19,8 @@ function order_pages_by_title( $args, $ctype, $post_id ) {
 add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 ```
 
+Note that since we check the direction, only pages will be affected by this change.
+
 ### Create published pages
 
 By default, when you create a page directly from the P2P admin box, it's status will be 'draft'. If you want it to be published immediately, you can do something like this:
