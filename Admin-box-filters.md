@@ -8,7 +8,7 @@ You can do this with a little bit of PHP:
 ```php
 <?php
 function order_pages_by_title( $args, $ctype, $post_id ) {
-	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->direction ) {
+	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->get_direction() ) {
 		$args['orderby'] = 'title';
 		$args['order'] = 'asc';
 	}
