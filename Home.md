@@ -14,7 +14,6 @@ Utilities:
 * [[each_connected()|Looping The Loop]] - get connections for multiple posts in one query
 * [[get_related()|Related posts]] - get other posts connected to a certain post
 * [[connect()|Creating connections programatically]] - create connections programmatically
-* [[p2p_list_posts()|Using p2p_list_posts()]] - quick way to display a list of posts
 
 Admin UI:
 
