@@ -1,4 +1,4 @@
-Since version 0.9, when [[registering a connection type|Basic usage]], you can set the 'sortable' flag:
+When [[registering a connection type|Basic usage]], you can set the 'sortable' flag:
 
 ```php
 	p2p_register_connection_type( array(
