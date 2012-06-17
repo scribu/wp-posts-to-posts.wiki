@@ -34,7 +34,7 @@ Reference:
 
 For developers:
 
-* [Code reference](http://scribu.github.com/wp-posts-to-posts)
+* [Class diagram](http://i.imgur.com/lMYEP.png)
 * [[Development guide]]
 
 Misc:
