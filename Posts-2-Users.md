@@ -18,6 +18,6 @@ To get a list of users connected to a certain post, you can write:
 ```php
 $users = get_users( array(
   'connected_type' => 'multiple_authors',
-  'connected_items' => $post_id
+  'connected_items' => $post
 ) );
 ```
