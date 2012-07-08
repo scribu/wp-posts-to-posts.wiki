@@ -7,8 +7,8 @@ Here is a list of all the arguments that you can pass to `WP_Query` or to `get_u
 
 ### 'connected_items'
 
-* `'connected_items' => $post_id`
-* `'connected_items' => array( $post_id_1, $post_id_2, ... )`
+* `'connected_items' => $post`
+* `'connected_items' => array( $post_1, $post_2, ... )`
 * `'connected_items' => 'any'`
 
 ### 'connected_direction'
