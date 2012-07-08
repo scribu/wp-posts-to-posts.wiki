@@ -55,4 +55,6 @@ The second syntax is the same as for 'meta_query': http://codex.wordpress.org/Cl
 'connected_order_num' => true or false
 ```
 
+... where `$meta_key` is a connection custom field.
+
 When the connection type has `'sortable' => true`, the order arguments are automatically set.
