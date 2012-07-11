@@ -24,3 +24,12 @@ Show the admin column only on the 'to' end:
 ```
 'admin_column' => 'to'
 ```
+
+Example:
+
+```
+p2p_register_connection_type( array(
+  ...
+  'admin_column' => 'to'
+) );
+```
