@@ -24,8 +24,16 @@ function register_my_meta_box() {
 function render_my_meta_box( $post ) {
 	echo 'This is my box.';
 
-	p2p_list_posts( p2p_type( 'posts_to_pages' )->get_connected( $post->ID ) );
+	$ctype = p2p_type( 'posts_to_pages' )->get_connected( $post );
+?>
+
+<ul>
+<?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
+	<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
+<?php endwhile; ?>
+</ul>
+<?php
 }
 ```
 
-Note that you have to handle connection saving yourself.
+Note that you have to handle connection saving yourself. See [[Creating connections programatically]].
