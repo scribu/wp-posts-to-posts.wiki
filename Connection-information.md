@@ -1,4 +1,4 @@
-With Posts 2 Posts, it's possible to store arbitrary information _per connection_.
+With Posts 2 Posts, it's possible to store arbitrary information _per connection_, i.e. to have connection metadata.
 
 ### Defining editable fields
 
