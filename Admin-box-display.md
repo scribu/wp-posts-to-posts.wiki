@@ -41,11 +41,15 @@ p2p_register_connection_type( array(
       'singular_name' => __( 'Person', 'my-textdomain' ),
       'search_items' => __( 'Search people', 'my-textdomain' ),
       'not_found' => __( 'No people found.', 'my-textdomain' ),
+      'create' => __( 'Create Connections', 'my-textdomain' ),
   ),
   'to_labels' => array(
       'singular_name' => __( 'Item', 'my-textdomain' ),
       'search_items' => __( 'Search items', 'my-textdomain' ),
       'not_found' => __( 'No items found.', 'my-textdomain' ),
+      'create' => __( 'Create Connections', 'my-textdomain' ),
   ),
 ) );
 ```
+
+Note that the 'create' label was added in P2P 1.4.
