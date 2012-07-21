@@ -4,6 +4,7 @@ Posts-to-posts:
 * [Microkid's Related Posts](http://wordpress.org/extend/plugins/microkids-related-posts/)
 * [Relation Post Types](http://wordpress.org/extend/plugins/relation-post-types/)
 * [ZigConnect](http://wordpress.org/extend/plugins/zigconnect/)
+* [CPT-onomies](http://wordpress.org/extend/plugins/cpt-onomies/)
 
 Posts-to-users:
 
