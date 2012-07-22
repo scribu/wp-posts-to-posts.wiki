@@ -19,14 +19,14 @@ p2p_register_connection_type( array(
 		'role' => array( 
 			'title' => 'Role',
 			'type' => 'select',
-			'values' => array( 'support', 'manager', 'engineer' )
+			'values' => array( 'engineer', 'support', 'manager' )
 		),
 		'special' => array(
 			'title' => 'Special',
 			'type' => 'checkbox'
 		),
-		'color' => array(
-			'title' => 'Color',
+		'colors' => array(
+			'title' => 'Colors',
 			'type' => 'checkbox',
 			'values' => array( 'green', 'yellow', 'blue', 'white' ),
 			'default' => 'blue'
@@ -38,13 +38,11 @@ p2p_register_connection_type( array(
 Each connection in the box will now have four additional columns:
 
 * a 'Count' column, with a simple text input.
-* a 'Strength' column, with a dropdown with two possible values: strong and weak.
+* a 'Role' column, with a dropdown with 3 possible values: engineer, support, and manager.
 * a 'Special' column, with a single checkbox.
-* a 'Color' column, with several checkboxes.
+* a 'Colors' column, with several checkboxes.
 
 #### Dynamic default values
-
-**(since 1.3.1-alpha)**
 
 The 'default' key allows you to pre-fill a field with a static value. But what if you wanted for example to fill it with the excerpt of one of the posts? Instead of a static value, you can pass a callback:
 
