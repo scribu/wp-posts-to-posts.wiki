@@ -37,10 +37,10 @@ p2p_register_connection_type( array(
 
 Each connection in the box will now have four additional columns:
 
-* a Count column, with a simple text input.
-* a Type column, with a dropdown with two possible values: strong and weak.
-* a Special column, with a single checkbox.
-* a Color column, with several checkboxes.
+* a 'Count' column, with a simple text input.
+* a 'Strength' column, with a dropdown with two possible values: strong and weak.
+* a 'Special' column, with a single checkbox.
+* a 'Color' column, with several checkboxes.
 
 #### Dynamic default values
 
