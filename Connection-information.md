@@ -16,10 +16,10 @@ p2p_register_connection_type( array(
 			'title' => 'Count',
 			'type' => 'text',
 		),
-		'strength' => array( 
-			'title' => 'Strength',
+		'role' => array( 
+			'title' => 'Role',
 			'type' => 'select',
-			'values' => array( 'strong', 'weak' )
+			'values' => array( 'support', 'manager', 'engineer' )
 		),
 		'special' => array(
 			'title' => 'Special',
