@@ -16,8 +16,8 @@ p2p_register_connection_type( array(
 			'title' => 'Count',
 			'type' => 'text',
 		),
-		'type' => array( 
-			'title' => 'Type',
+		'strength' => array( 
+			'title' => 'Strength',
 			'type' => 'select',
 			'values' => array( 'strong', 'weak' )
 		),
