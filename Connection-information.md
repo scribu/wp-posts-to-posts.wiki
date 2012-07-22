@@ -12,7 +12,10 @@ p2p_register_connection_type( array(
 	'to' => 'page',
  
 	'fields' => array(
-		'count' => 'Count',
+		'count' => array(
+			'title' => 'Count',
+			'type' => 'text',
+		),
 		'type' => array( 
 			'title' => 'Type',
 			'type' => 'select',
