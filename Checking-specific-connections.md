@@ -12,3 +12,5 @@ if ( $p2p_id ) {
   // connection doesn't exist
 }
 ```
+
+`$post_a` and `$post_b` are post (or user) objects.
