@@ -12,7 +12,7 @@ p2p_type( 'YOUR_CONNECTION_TYPE' )->connect( $from_id, $to_id, array(
 p2p_type( 'YOUR_CONNECTION_TYPE' )->disconnect( $from_id, $to_id );
 ```
 
-The advantage of using this API is that it enforces all the rules you set when defining the connection type, such as 'prevent_duplicates' and 'cardinality'.
+The advantage of using this API is that it _enforces_ all the rules you set when defining the connection type, such as 'prevent_duplicates' and 'cardinality'.
 
 ### Low-level API
 
@@ -26,4 +26,4 @@ p2p_create_connection( 'YOUR_CONNECTION_TYPE', array(
 ) );
 ```
 
-"low-level" means that it doesn't do any logic checks; it doesn't even check if the connection type is registered. Use with caution.
+"low-level" means that it _does not enforce_ any logic checks; it doesn't even check if the connection type is registered. Use with caution.
