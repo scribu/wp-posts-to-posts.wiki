@@ -12,7 +12,7 @@ p2p_type( 'YOUR_CONNECTION_TYPE' )->connect( $from_id, $to_id, array(
 p2p_type( 'YOUR_CONNECTION_TYPE' )->disconnect( $from_id, $to_id );
 ```
 
-The advantage of using this API is that it enforces all the rules you set when defining the connection type, such as 'cardinality'.
+The advantage of using this API is that it enforces all the rules you set when defining the connection type, such as 'prevent_duplicates' and 'cardinality'.
 
 ### Low-level API
 
