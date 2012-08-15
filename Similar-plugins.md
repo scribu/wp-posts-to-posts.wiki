@@ -5,6 +5,8 @@ Posts-to-posts:
 * [Relation Post Types](http://wordpress.org/extend/plugins/relation-post-types/)
 * [ZigConnect](http://wordpress.org/extend/plugins/zigconnect/)
 * [CPT-onomies](http://wordpress.org/extend/plugins/cpt-onomies/)
+* [Custom Post Types Relationships](http://wordpress.org/extend/plugins/custom-post-types-relationships-cptr/screenshots/)
+* [Related Items](http://wordpress.org/extend/plugins/related-items/)
 
 Posts-to-users:
 
