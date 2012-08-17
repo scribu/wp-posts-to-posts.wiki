@@ -28,7 +28,7 @@ By default, when you create a page directly from the P2P admin box, it's status 
 ```php
 <?php
 function p2p_published_by_default( $args, $ctype ) {
-	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
+	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->get_direction() ) {
 		$args['post_status'] = 'publish';
 	}
 
@@ -55,7 +55,7 @@ All of the above filters pass the follwing arguments to the callbacks:
 ```php
 <?php
 function restrict_p2p_box_display( $show, $ctype, $post ) {
-	if ( 'YOUR_CONNECTION_TYPE' == $ctype->name ) {
+	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->get_direction() ) {
 		return ( 'YOUR-TEMPLATE.php' == $post->page_template );
 	}
 
