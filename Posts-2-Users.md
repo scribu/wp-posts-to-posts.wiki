@@ -21,3 +21,14 @@ $users = get_users( array(
   'connected_items' => $post
 ) );
 ```
+
+To get a list of posts connected to a certain user, you can write:
+
+```php
+$users = get_posts( array(
+  'connected_type' => 'multiple_authors',
+  'connected_items' => $user,
+  'suppress_filters' => false,
+  'nopaging' => true
+) );
+```
