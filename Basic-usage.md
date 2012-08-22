@@ -19,11 +19,11 @@ function my_connection_types() {
 		'to' => 'page'
 	) );
 }
-add_action( 'wp_loaded', 'my_connection_types' );
+add_action( 'p2p_init', 'my_connection_types' );
 ?>
 ```
 
-If you call `p2p_register_connection_type()` directly from your functions.php file, it won't work. It needs to be placed in a function hooked to 'wp_loaded', as above.
+If you call `p2p_register_connection_type()` directly from your functions.php file, it won't work. It needs to be placed in a function hooked to 'p2p_init', as above.
 
 Go to the admin area and create a few connections.
 
