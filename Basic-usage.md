@@ -9,10 +9,6 @@ In your theme's `functions.php` file, add:
 ```php
 <?php
 function my_connection_types() {
-	// Make sure the Posts 2 Posts plugin is active.
-	if ( !function_exists( 'p2p_register_connection_type' ) )
-		return;
-
 	p2p_register_connection_type( array(
 		'name' => 'posts_to_pages',
 		'from' => 'post',
