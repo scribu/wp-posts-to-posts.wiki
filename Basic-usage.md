@@ -27,6 +27,8 @@ Go to the admin area and create a few connections.
 
 Now, you will probably want to display these connections somewhere.
 
+On a single post archive, we can use the `get_queried_object()` function to retrieve the current post being displayed.
+
 The next block of code will display a list of pages that are connected *from* the current post. Add it to your theme's `single.php` file:
 
 ```php
@@ -55,8 +57,6 @@ wp_reset_postdata();
 endif;
 ?>
 ```
-
-Note that `get_queried_object()` will only work when viewing a single post. When viewing a category archive, for example, it will return the category, which Posts 2 Posts won't know how to handle.
 
 ### Displaying connected posts
 
@@ -91,11 +91,9 @@ endif;
 
 You can see the code is almost identical. The only difference is that we replaced 'Related pages' with 'Related posts'.
 
-### Using get_posts
+### Using get_posts()
 
-The above methods can be applied using the get_posts function, with one extra argument - setting 'suppress_filters' to false. This is because the default get_posts setting for this is true, although using WP_Query the default is false. 
-
-E.g.
+The above methods can be applied using the `get_posts()` function, with one extra argument - setting 'suppress_filters' to false. Example:
 
 ```php
 <?php
