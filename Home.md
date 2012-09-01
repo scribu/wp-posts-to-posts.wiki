@@ -35,7 +35,7 @@ Reference:
 
 For developers:
 
-* [[Class diagram]]
+* [[Class diagrams]]
 * [[Development guide]]
 
 Misc:
