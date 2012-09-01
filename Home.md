@@ -35,7 +35,7 @@ Reference:
 
 For developers:
 
-* [Class diagram](http://i.imgur.com/sTylg.png)
+* [[Class diagram]]
 * [[Development guide]]
 
 Misc:
