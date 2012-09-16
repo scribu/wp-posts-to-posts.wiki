@@ -8,7 +8,6 @@ Examples:
 
 ```
 Unordered list:
-
 [p2p_connected type=posts_to_pages]
 ```
 
