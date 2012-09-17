@@ -33,11 +33,7 @@ Reference:
 * [[Data organization]]
 * [[Query vars]]
 * [[Capabilities]]
-
-For developers:
-
 * [[Class diagrams]]
-* [[Development guide]]
 
 Misc:
 
