@@ -4,6 +4,7 @@ Connection types:
 
 1. [[Basic usage]]
 1. [[Shortcodes]]
+1. [[Nested Connections]]
 1. [[Reciprocal connections]]
 1. [[Connection information]]
 1. [[Duplicate connections and cardinality]]
@@ -12,7 +13,6 @@ Connection types:
 
 Utilities:
 
-* [[each_connected()|Looping The Loop]] - get connections for multiple posts in one query
 * [[get_related()|Related posts]] - get other posts connected to a certain post
 * [[connect()|Creating connections programatically]] - create connections programmatically
 * [[get_p2p_id()|Checking specific connections]] - check if two posts are connected
