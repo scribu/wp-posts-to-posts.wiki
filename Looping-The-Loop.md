@@ -5,13 +5,17 @@ Continuing from the [[Basic usage]] tutorial, let's say that you want to display
 You could just copy the code you used for a single post:
 
 ```php
-<?php while ( have_posts() ) : the_post(); ?>
+<?php while ( $wp_query->have_posts() ) : $wp_query->the_post(); ?>
 
 	<?php the_title(); ?>
 
 	<?php
 		// Find connected pages
-		$connected = p2p_type( 'posts_to_pages' )->get_connected( $post );
+		$connected = new WP_Query( array(
+			'connected_type' => 'posts_to_pages',
+			'connected_items' => $post,
+			'nopaging' => true
+		) );
 
 		// Display connected pages
 		echo '<p>Related pages:</p>';
@@ -46,7 +50,7 @@ Here's how that would look like:
 p2p_type( 'posts_to_pages' )->each_connected( $wp_query );
 ?>
 
-<?php while ( have_posts() ) : the_post(); ?>
+<?php while ( $wp_query->have_posts() ) : $wp_query->the_post(); ?>
 
 	<?php the_title(); ?>
 
@@ -91,6 +95,7 @@ p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'location
 	<?php
 		// Display connected actors
 		echo '<p>Actors:</p>';
+
 		foreach ( $post->actors as $post ) : setup_postdata( $post );
 			the_title();
 
