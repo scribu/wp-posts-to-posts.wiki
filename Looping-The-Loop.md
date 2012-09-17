@@ -81,7 +81,7 @@ You can use each_connected() on custom queries and multiple times on the same qu
 ```php
 <?php
 $my_query = new WP_Query( array(
-  'post_type' => 'movie'
+	'post_type' => 'movie'
 ) );
 
 p2p_type( 'movies_to_actors' )->each_connected( $my_query, array(), 'actors' );
@@ -106,6 +106,7 @@ while ( $my_query->have_posts() ) : $my_query->the_post(); ?>
 
 	// Display connected locations
 	echo '<p>Filming locations:</p>';
+
 	foreach ( $post->locations as $post ) : setup_postdata( $post );
 		the_title();
 
