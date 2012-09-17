@@ -10,23 +10,23 @@ You could just copy the code you used for a single post:
 	<?php the_title(); ?>
 
 	<?php
-		// Find connected pages
-		$connected = new WP_Query( array(
-			'connected_type' => 'posts_to_pages',
-			'connected_items' => $post,
-			'nopaging' => true
-		) );
+	// Find connected pages
+	$connected = new WP_Query( array(
+		'connected_type' => 'posts_to_pages',
+		'connected_items' => $post,
+		'nopaging' => true
+	) );
 
-		// Display connected pages
-		echo '<p>Related pages:</p>';
+	// Display connected pages
+	echo '<p>Related pages:</p>';
 
-		while ( $connected->have_posts() ) : $connected->the_post();
-			the_title();
+	while ( $connected->have_posts() ) : $connected->the_post();
+		the_title();
 
-			...
-		endwhile;
+		...
+	endwhile;
 
-		wp_reset_postdata(); // set $post back to original post
+	wp_reset_postdata(); // set $post back to original post
 	?>
 
 <?php endwhile; ?>
@@ -55,16 +55,16 @@ p2p_type( 'posts_to_pages' )->each_connected( $wp_query );
 	<?php the_title(); ?>
 
 	<?php
-		// Display connected pages
-		echo '<p>Related pages:</p>';
+	// Display connected pages
+	echo '<p>Related pages:</p>';
 
-		foreach ( $post->connected as $post ) : setup_postdata( $post );
-			the_title();
+	foreach ( $post->connected as $post ) : setup_postdata( $post );
+		the_title();
 
-			...
-		endforeach;
+		...
+	endforeach;
 
-		wp_reset_postdata(); // set $post back to original post
+	wp_reset_postdata(); // set $post back to original post
 	?>
 
 <?php endwhile; ?>
@@ -88,31 +88,31 @@ p2p_type( 'movies_to_actors' )->each_connected( $my_query, array(), 'actors' );
 
 p2p_type( 'movies_to_locations' )->each_connected( $my_query, array(), 'locations' );
 
-<?php while ( $my_query->have_posts() ) : $my_query->the_post(); ?>
+while ( $my_query->have_posts() ) : $my_query->the_post(); ?>
 
 	<?php the_title(); ?>
 
 	<?php
-		// Display connected actors
-		echo '<p>Actors:</p>';
+	// Display connected actors
+	echo '<p>Actors:</p>';
 
-		foreach ( $post->actors as $post ) : setup_postdata( $post );
-			the_title();
+	foreach ( $post->actors as $post ) : setup_postdata( $post );
+		the_title();
 
-			...
-		endforeach;
+		...
+	endforeach;
 
-		wp_reset_postdata();
+	wp_reset_postdata();
 
-		// Display connected locations
-		echo '<p>Filming locations:</p>';
-		foreach ( $post->locations as $post ) : setup_postdata( $post );
-			the_title();
+	// Display connected locations
+	echo '<p>Filming locations:</p>';
+	foreach ( $post->locations as $post ) : setup_postdata( $post );
+		the_title();
 
-			...
-		endforeach;
+		...
+	endforeach;
 
-		wp_reset_postdata();
+	wp_reset_postdata();
 	?>
 
 <?php endwhile; ?>
