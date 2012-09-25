@@ -1,4 +1,4 @@
-So you're having trouble with the Posts 2 Posts plugin and you need help. Or, you've found a bug and you want to report it. Here's what you need to do, where "plugin X" is Posts 2 Posts:
+So you're having trouble with the Posts 2 Posts plugin and you need help. Here's what you can do:
 
 ![Imgur](http://i.imgur.com/wScmw.png)
 
