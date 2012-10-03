@@ -27,3 +27,5 @@ p2p_register_connection_type( array(
 ```
 
 Now, a post can still connect to *many* other pages, but a page can connect to only *one* post.
+
+This can be reversed also using many-to-one.
