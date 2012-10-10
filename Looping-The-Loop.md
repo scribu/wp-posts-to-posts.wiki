@@ -1,1 +1,1 @@
-This page has moved: [[Nested Connections]]
+This page has moved: [[each_connected]]
