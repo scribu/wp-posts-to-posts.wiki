@@ -1,4 +1,4 @@
-If [[each_connected()|Looping The Loop]] seems confusing, you can do it yourself:
+If [[each_connected()|each_connected]] seems confusing, you can do it yourself:
 
 ```php
 $connected = new WP_Query( array(
