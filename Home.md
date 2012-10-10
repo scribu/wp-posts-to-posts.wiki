@@ -4,7 +4,7 @@ Connection types:
 
 1. [[Basic usage]]
 1. [[Shortcodes]]
-1. [[Nested Connections]]
+1. [[Looping The Loop|each_connected]]
 1. [[Reciprocal connections]]
 1. [[Connection information]]
 1. [[Duplicate connections and cardinality]]
