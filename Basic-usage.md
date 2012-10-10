@@ -108,4 +108,4 @@ $connected = get_posts( array(
 
 ### Working with an archive of posts
 
-The above examples work for single post archives. If you would want to get a list of connections for _each_ post in an archive, you can use [[each_connected()|Looping The Loop]].
+The above examples work for single post archives. If you would want to get a list of connections for _each_ post in an archive, you can use [[each_connected()|each_connected]].
