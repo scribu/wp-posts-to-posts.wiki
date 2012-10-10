@@ -150,3 +150,4 @@ while ( $my_query->have_posts() ) : $my_query->the_post();
 endwhile;
 ```
 
+You might also want to read about [[p2p_distribute_connected()|p2p_distribute_connected]]
