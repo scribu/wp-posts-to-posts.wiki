@@ -29,6 +29,8 @@ function my_p2p_template_handling( $html, $connected, $ctype, $mode ) {
 }
 ```
 
+That code could go in your theme's `functions.php` or in a custom plugin.
+
 Now, say you have a `posts_to_pages` connection type and you've set up a widget for it. If you create a `p2p-ul-posts_to_pages.php` file in your theme, the widget will load that file to render the list of connected items.
 
 Here's what that file might look like:
