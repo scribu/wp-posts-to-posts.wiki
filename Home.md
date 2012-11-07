@@ -1,6 +1,6 @@
 Welcome to the [Posts 2 Posts](http://wordpress.org/extend/plugins/posts-to-posts/) plugin wiki! Let's get started.
 
-Connection types:
+Defining connection types:
 
 1. [[Basic usage]]
 1. [[Shortcodes]]
@@ -14,9 +14,9 @@ Connection types:
 Utilities:
 
 * [[Troubleshooting]]
-* [[get_related()|Related posts]] - get other posts connected to a certain post
-* [[connect()|Creating connections programatically]] - create connections programmatically
-* [[get_p2p_id()|Checking specific connections]] - check if two posts are connected
+* [[Related posts]] - get other posts connected to a certain post
+* [[Checking specific connections]] - check if two posts are connected
+* [[Creating connections programatically]]
 
 Admin UI:
 
