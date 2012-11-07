@@ -10,10 +10,10 @@ Connection types:
 1. [[Duplicate connections and cardinality]]
 1. [[Connection ordering]]
 1. [[Posts 2 Users]]
-1. [[Troubleshooting]]
 
 Utilities:
 
+* [[Troubleshooting]]
 * [[get_related()|Related posts]] - get other posts connected to a certain post
 * [[connect()|Creating connections programatically]] - create connections programmatically
 * [[get_p2p_id()|Checking specific connections]] - check if two posts are connected
