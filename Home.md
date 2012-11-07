@@ -16,7 +16,7 @@ Utilities:
 * [[Troubleshooting]]
 * [[Related posts]] - get other posts connected to a certain post
 * [[Checking specific connections]] - check if two posts are connected
-* [[Creating connections programatically]]
+* [[Creating connections programmatically]]
 
 Admin UI:
 
