@@ -61,10 +61,12 @@ p2p_register_connection_type( array(
 	)
 ) );
 
-function my_get_blurb( $connection ) {
+function my_get_blurb( $connection, $direction ) {
 	global $post;
 
-	$post = get_post( $connection->p2p_from );
+	$key = ( 'from' == $direction ) ? 'p2p_to' : 'p2p_from';
+
+	$post = get_post( $connection->$key );
 	setup_postdata( $post );
 
 	return get_the_excerpt();
