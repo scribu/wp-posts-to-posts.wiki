@@ -62,7 +62,12 @@ p2p_register_connection_type( array(
 ) );
 
 function my_get_blurb( $connection ) {
-	return get_the_excerpt( $connection->p2p_to );
+	global $post;
+
+	$post = get_post( $connection->p2p_from );
+	setup_postdata( $post );
+
+	return get_the_excerpt();
 }
 ```
 
