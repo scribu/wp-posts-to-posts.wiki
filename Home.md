@@ -26,7 +26,7 @@ Admin UI:
 
 Extensibility:
 
-1. [[Widget and shortcode filters|Actions and filters]]
+1. [[Actions and filters]]
 1. [[Admin box filters]]
 
 Reference:
