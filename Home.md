@@ -23,6 +23,7 @@ Admin UI:
 1. [[Admin box display]]
 1. [[Custom admin boxes]]
 1. [[Admin column display]]
+1. [[Admin dropdown display]]
 
 Extensibility:
 
