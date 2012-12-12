@@ -35,7 +35,7 @@ p2p_register_connection_type( array(
 	'to' => 'employee',
 	'cardinality' => 'one-to-many',
 	'title' => array( 'from' => 'Managed by', 'to' => 'Manages' )
-);
+) );
 ```
 
 In this mode, when editing an employee, you will see two meta boxes, one titled 'Managed by' and another one titled 'Manages'.
