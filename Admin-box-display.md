@@ -1,31 +1,26 @@
-Below are examples of values you can pass when [[registering a connection type|Basic usage]] to control where the connections metabox shows up in the admin:
-
-Don't show the admin box at all:
+When [[registering a connection type|Basic usage]], you can control if and where the connections metabox shows up in the admin:
 
 ```
-'admin_box' => false
+p2p_register_connection_type( array(
+  ...
+  'admin_box' => array(
+    'show' => 'any',
+    'context' => 'side'
+  )
+) );
 ```
 
-Show the admin box only on the 'from' end:
+Possible values for the 'show' key:
 
-```
-'admin_box' => 'from'
-```
+* `'any'` - show admin box everywhere (default)
+* `'from'` - show the admin column only on the 'from' end
+* `'to'` - show the admin column only on the 'to' end
+* `false` - don't show admin box at all
 
-Show the admin box only on the 'to' end:
+Possible values for the 'context' key:
 
-```
-'admin_box' => 'to'
-```
-
-Show the admin box on the main column, instead of in the sidebar:
-
-```
-'admin_box' => array(
-  'show' => 'any',
-  'context' => 'advanced'
-)
-```
+* `'side'` - show admin box in the right column
+* `'advanced'` - show the admin box under the main content editor
 
 ### Customising the labels
 
@@ -51,5 +46,3 @@ p2p_register_connection_type( array(
   ),
 ) );
 ```
-
-Note that the 'create' label was added in P2P 1.4.

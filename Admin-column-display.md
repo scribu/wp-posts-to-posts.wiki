@@ -11,7 +11,7 @@ p2p_register_connection_type( array(
 
 Possible values:
 
-* `'any'` - show admin columns everywhere:
+* `'any'` - show admin columns everywhere
 * `'from'` - show the admin column only on the 'from' end
 * `'to'` - show the admin column only on the 'to' end
 * `false` - don't show admin columns at all (default)
