@@ -24,7 +24,7 @@ function register_my_meta_box() {
 function render_my_meta_box( $post ) {
 	echo 'This is my box.';
 
-	$ctype = p2p_type( 'posts_to_pages' )->get_connected( $post );
+	$connected = p2p_type( 'posts_to_pages' )->get_connected( $post );
 ?>
 
 <ul>
