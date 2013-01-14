@@ -36,4 +36,4 @@ function render_my_meta_box( $post ) {
 }
 ```
 
-Note that you have to handle connection saving yourself. See [[Creating connections programatically]].
+Note that you have to handle connection saving yourself. See [[Creating connections programmatically]].
