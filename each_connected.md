@@ -23,6 +23,8 @@ You could just copy the code you used for a single post:
 	while ( $connected->have_posts() ) : $connected->the_post();
 		the_title();
 
+		echo '<p>Connection ID: ' . $post->p2p_id . '</p>';
+
 		...
 	endwhile;
 
@@ -60,6 +62,8 @@ p2p_type( 'posts_to_pages' )->each_connected( $wp_query );
 
 	foreach ( $post->connected as $post ) : setup_postdata( $post );
 		the_title();
+
+		echo '<p>Connection ID: ' . $post->p2p_id . '</p>';
 
 		...
 	endforeach;
