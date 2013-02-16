@@ -1,3 +1,5 @@
+It's possible to define a custom sort order for each connection.
+
 When [[registering a connection type|Basic usage]], you can set the 'sortable' flag:
 
 ```php
