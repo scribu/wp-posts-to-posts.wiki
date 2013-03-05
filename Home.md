@@ -36,6 +36,8 @@ Reference:
 * [[Query vars]]
 * [[Capabilities]]
 * [[Class diagrams]]
+* [[p2p_register_connection_type()|p2p_register_connection_type]]
+* [[p2p_distribute_connected()|p2p_distribute_connected]]
 
 Misc:
 
