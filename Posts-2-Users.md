@@ -32,3 +32,5 @@ $posts = get_posts( array(
   'nopaging' => true
 ) );
 ```
+
+*Note*: Currently (P2P 1.5), the connections metabox will not show up when editing a user. See https://github.com/scribu/wp-posts-to-posts/issues/261
