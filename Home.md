@@ -38,6 +38,7 @@ Reference:
 * [[Class diagrams]]
 * [[p2p_register_connection_type()|p2p_register_connection_type]]
 * [[p2p_distribute_connected()|p2p_distribute_connected]]
+* [[get_adjacent_items()|get_adjacent_items]]
 
 Misc:
 
