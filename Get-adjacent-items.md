@@ -1,4 +1,4 @@
-The    ````get_adjacent_items()````      gets links to previous, next sibling items and parent items
+The    ````get_adjacent_items()````      function takes the ID of the current post and returns the WP_Post objects for the previous and next sibling items and for the parent items.
 
 ```php
 <?php
