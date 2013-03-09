@@ -2,7 +2,7 @@ Often we want to create navigation links to the next and previous post in a seri
 
 In this example we have linked many posts to one series. We set up our post relationships in functions.php like so:
 
-````php
+```php
 function my_connection_types() {
 	p2p_register_connection_type( array(
 		'name' => 'post_to_series', 
@@ -12,7 +12,7 @@ function my_connection_types() {
 		'cardinality' => 'many-to-one', //optional
 	) );
 }
-````
+```
 
 Then we add the following to our single.php template to affect posts that are connected to a series.
 
