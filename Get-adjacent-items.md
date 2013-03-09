@@ -2,7 +2,7 @@ The    ````get_adjacent_items()````      function takes the ID of the current po
 
 ```php
 <?php
-$items = p2p_type( $connection_type)->get_adjacent_items( $episode_id );
+$items = p2p_type('posts_to_series')->get_adjacent_items( $episode_id );
 
 echo '<br> parent: '. get_permalink( $items['parent'] ); 
 
