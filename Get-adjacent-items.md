@@ -1,6 +1,6 @@
-Often we want to create navigation links to the next and previous post in a series and the series itself. This is what     ````get_adjacent_items()````      function does; given the ID of the current post it returns the WP_Post objects for the previous and next sibling posts, if they exist and for the parent series.
+Often we want to create navigation links to the next and previous post in a series and the series itself. This is what the `get_adjacent_items()` method does; given the ID of the current post it returns the WP_Post objects for the previous and next sibling posts, if they exist and for the parent series.
 
-In this example we have linked many posts to one series. We set up our post relationships in functions.php like so:
+In the following example we have linked many posts to one series. We set up our connection type like so:
 
 ```php
 <?php
