@@ -4,7 +4,7 @@ The plugin comes with two [shortcodes](http://codex.wordpress.org/Shortcode), wh
 
 The `[p2p_connected]` shortcode will show a list of items connected to the current post.
 
-Examples:
+Just insert one of the following examples into your post content:
 
 ```
 Unordered list:
