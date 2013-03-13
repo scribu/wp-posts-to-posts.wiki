@@ -33,6 +33,4 @@ Ordered list:
 [p2p_related type=posts_to_pages mode=ol]
 ```
 
-The `inline` mode was introduced in version 1.4.3-alpha.
-
 For changing the output of a shortcode, see [[Actions and filters]].
