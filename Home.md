@@ -39,6 +39,7 @@ Reference:
 * [[p2p_register_connection_type()|p2p_register_connection_type]]
 * [[p2p_distribute_connected()|p2p_distribute_connected]]
 * [[get_adjacent_items()|Get-adjacent-items]]
+* [[each_connected()]]
 
 Misc:
 
