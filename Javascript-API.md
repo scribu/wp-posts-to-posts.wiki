@@ -8,7 +8,7 @@ Manually trigger a refresh of the connection candidates for a given metabox:
 P2PAdmin.boxes['YOUR_CONNECTION_TYPE'].candidates.sync()
 ```
 
-Clear all the connections for a particular connection type:
+Delete all the connections for a particular connection type (for the current post):
 
 ```js
 P2PAdmin.boxes['YOUR_CONNECTION_TYPE'].connections.clear()
