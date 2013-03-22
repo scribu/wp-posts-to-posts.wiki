@@ -31,7 +31,7 @@ By default, when you create a page directly from the P2P admin box, it's status 
 
 ```php
 <?php
-function p2p_published_by_default( $args, $ctype ) {
+function p2p_published_by_default( $args, $ctype, $post_id ) {
 	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->get_direction() ) {
 		$args['post_status'] = 'publish';
 	}
@@ -39,7 +39,7 @@ function p2p_published_by_default( $args, $ctype ) {
 	return $args;
 }
 
-add_filter( 'p2p_new_post_args', 'p2p_published_by_default', 10, 2 );
+add_filter( 'p2p_new_post_args', 'p2p_published_by_default', 10, 3 );
 ```
 
 Here are the filters which you can use for altering the admin boxes behaviour:
