@@ -1,4 +1,12 @@
-### Ordering pages alphabetically
+Table of contents:
+
+* [p2p_connectable_args](#p2p_connectable_args)
+* [p2p_new_post_args](#p2p_new_post_args)
+* [p2p_admin_box_show](#p2p_admin_box_show)
+
+### p2p_connectable_args
+
+Example: Ordering pages alphabetically
 
 Given the ['posts_to_pages'](https://github.com/scribu/wp-posts-to-posts/wiki/Basic-usage) connection type,
 say you want to display the candidate pages alphabetically instead of chronologically when creating connections.
@@ -21,7 +29,9 @@ add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 
 Note that, since we check the direction, only pages will be affected by this change.
 
-### Create published pages
+### p2p_new_post_args
+
+Example: Create published pages
 
 By default, when you create a page directly from the P2P admin box, it's status will be 'draft'. If you want it to be published immediately, you can do something like this:
 
