@@ -51,7 +51,7 @@ Right after a connection is created, the 'p2p_created_connection' action fires, 
 Here's an example of how you could add an item to the BuddyPress activity stream each time a connection of a certain type is created:
 
 ```php
-
+<?php
 function handle_new_connection( $p2p_id ) {
   $connection = p2p_get_connection( $p2p_id );
 
