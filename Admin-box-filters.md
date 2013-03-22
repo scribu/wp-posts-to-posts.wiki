@@ -1,11 +1,3 @@
-<!-- --- title: New Title -->
-
-Table of contents:
-
-* <a href="#p2p_connectable_args">p2p_connectable_args</a>
-* [p2p_new_post_args](#p2p_new_post_args)
-* [p2p_admin_box_show](#p2p_admin_box_show)
-
 ### p2p_connectable_args
 
 Example: Ordering pages alphabetically
@@ -62,7 +54,9 @@ All of the above filters pass the follwing arguments to the callbacks:
 * object `$ctype` - the current P2P_Connection_Type instance.
 * mixed `$post_id` - the current post we're dealing with
 
-### Show the box only for pages with a certain template
+### p2p_admin_box_show
+
+Example: Show the box only for pages with a certain template.
 
 ```php
 <?php
