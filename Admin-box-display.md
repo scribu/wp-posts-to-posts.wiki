@@ -1,6 +1,7 @@
 When [[registering a connection type|Basic usage]], you can control if and where the connections metabox shows up in the admin:
 
-```
+```php
+<?php
 p2p_register_connection_type( array(
   ...
   'admin_box' => array(
