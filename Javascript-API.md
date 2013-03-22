@@ -1,3 +1,5 @@
+**(since 1.5.3-alpha)**
+
 The public API of the admin metabox is exposed via the `window.P2PAdmin` property.
 
 ### Examples
