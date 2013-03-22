@@ -1,4 +1,10 @@
+### p2p_connected_args
+
+Called before querying for posts that are already connected to the current post.
+
 ### p2p_connectable_args
+
+Called before querying for posts that the user can connect to the current post.
 
 Example: Ordering pages alphabetically
 
@@ -25,6 +31,8 @@ Note that, since we check the direction, only pages will be affected by this cha
 
 ### p2p_new_post_args
 
+Called before creating a post via the "New" tab.
+
 Example: Create published pages
 
 By default, when you create a page directly from the P2P admin box, it's status will be 'draft'. If you want it to be published immediately, you can do something like this:
@@ -41,18 +49,6 @@ function p2p_published_by_default( $args, $ctype, $post_id ) {
 
 add_filter( 'p2p_new_post_args', 'p2p_published_by_default', 10, 3 );
 ```
-
-Here are the filters which you can use for altering the admin boxes behaviour:
-
-* `'p2p_connectable_args'` - called before querying for posts that the user can connect to the current post.
-* `'p2p_connected_args'` - called before querying for posts that are already connected to the current post.
-* `'p2p_new_post_args'` - called before creating a post via the "New" tab.
-
-All of the above filters pass the follwing arguments to the callbacks:
-
-* array `$args` - the current arguments that are being filtered.
-* object `$ctype` - the current P2P_Connection_Type instance.
-* mixed `$post_id` - the current post we're dealing with
 
 ### p2p_admin_box_show
 
