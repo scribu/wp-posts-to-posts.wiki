@@ -1,3 +1,20 @@
+### p2p_admin_box_show
+
+Example: Show the box only for pages with a certain template.
+
+```php
+<?php
+function restrict_p2p_box_display( $show, $ctype, $post ) {
+	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->get_direction() ) {
+		return ( 'YOUR-TEMPLATE.php' == $post->page_template );
+	}
+
+	return $show;
+}
+
+add_filter( 'p2p_admin_box_show', 'restrict_p2p_box_display', 10, 3 );
+```
+
 ### p2p_connected_args
 
 Called before querying for posts that are already connected to the current post.
@@ -50,19 +67,21 @@ function p2p_published_by_default( $args, $ctype, $post_id ) {
 add_filter( 'p2p_new_post_args', 'p2p_published_by_default', 10, 3 );
 ```
 
-### p2p_admin_box_show
+### p2p_candidate_title
 
-Example: Show the box only for pages with a certain template.
+**(since 1.6-alpha)**
+
+Example: Display a custom field value after each candidate's title.
 
 ```php
 <?php
-function restrict_p2p_box_display( $show, $ctype, $post ) {
-	if ( 'posts_to_pages' == $ctype->name && 'to' == $ctype->get_direction() ) {
-		return ( 'YOUR-TEMPLATE.php' == $post->page_template );
+function append_date_to_candidate_title( $title, $ctype, $post ) {
+	if ( 'posts_to_pages' == $ctype->name && 'page' == $post->post_type ) {
+		$title .= " (" . $post->_wp_page_template . ")";
 	}
 
-	return $show;
+	return $title;
 }
 
-add_filter( 'p2p_admin_box_show', 'restrict_p2p_box_display', 10, 3 );
+add_filter( 'p2p_candidate_title', 'append_date_to_candidate_title', 10, 3 );
 ```
