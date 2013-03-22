@@ -1,6 +1,8 @@
+#1 Filters
+
 Table of contents:
 
-* [p2p_connectable_args](#p2p_connectable_args)
+* <a href="#p2p_connectable_args">p2p_connectable_args</a>
 * [p2p_new_post_args](#p2p_new_post_args)
 * [p2p_admin_box_show](#p2p_admin_box_show)
 
