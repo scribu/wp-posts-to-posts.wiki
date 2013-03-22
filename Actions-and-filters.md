@@ -44,7 +44,7 @@ Here's what that file might look like:
 
 The same will happen if you use a shortcode, such as `[p2p_connected type=posts_to_pages mode=ul]`.
 
-### 'p2p_created_connection' hook
+### p2p_created_connection
 
 Right after a connection is created, the 'p2p_created_connection' action fires, passing the $p2p_id of the new connection.
 
@@ -62,6 +62,6 @@ function handle_new_connection( $p2p_id ) {
 add_action( 'p2p_created_connection', 'handle_new_connection' );
 ```
 
-### 'p2p_delete_connections' hook
+### p2p_delete_connections
 
 Right before one or more connections are deleted, the 'p2p_delete_connection' action fires, passing the list of $p2p_id of the connections to be deleted.
