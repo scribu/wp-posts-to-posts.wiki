@@ -23,6 +23,17 @@ If you call `p2p_register_connection_type()` directly from your functions.php fi
 
 Go to the admin area and create a few connections.
 
+### Using `get_queried_object()`
+
+In the following examples, we're going to use a special function called `get_queried_object()`, which is built into WordPress. It returns different results based on what type of page you're currently on. For example:
+
+* if you're on a single post, it will return the post object
+* if you're on a page, it will return the page object
+* if you're on a category archive, it will return the category object
+* etc.
+
+There's a related function called `get_queried_object_id()`, which returns only the ID of the object, but uses the same logic as described above.
+
 ### Displaying connected pages
 
 Now, you will probably want to display these connections somewhere.
