@@ -25,7 +25,7 @@ Go to the admin area and create a few connections.
 
 ### Using `get_queried_object()`
 
-In the following examples, we're going to use a special function called `get_queried_object()`, which is built into WordPress. It returns different results based on what type of page you're currently on. For example:
+In the following examples, we're going to use a special function called [get_queried_object()](http://codex.wordpress.org/Function_Reference/get_queried_object), which is built into WordPress. It returns different results based on what type of page you're currently on. For example:
 
 * if you're on a single post, it will return the post object
 * if you're on a page, it will return the page object
