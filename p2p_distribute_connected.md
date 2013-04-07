@@ -9,3 +9,5 @@ $connected = new WP_Query( array(
 
 p2p_distribute_connected( $wp_query->posts, $connected->posts, 'connected' );
 ```
+
+For each element in `$wp_query->posts`, it will create a sub-array with the relevant elements from `$connected->posts`, under the key 'connected', i.e. `$post->connected`.
