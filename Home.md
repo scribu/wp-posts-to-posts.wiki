@@ -30,16 +30,19 @@ Extensibility:
 1. [[Admin box filters]]
 1. [[JavaScript API]]
 
-Reference:
+API reference:
 
-* [[Data organization]]
 * [[Query vars]]
-* [[Capabilities]]
-* [[Class diagrams]]
 * [[p2p_register_connection_type()|p2p_register_connection_type]]
 * [[p2p_distribute_connected()|p2p_distribute_connected]]
 * [[get_adjacent_items()|Get-adjacent-items]]
 * [[each_connected()|each_connected]]
+
+Architecture:
+
+* [[Data organization]]
+* [[Class diagrams]]
+* [[Capabilities]]
 
 Misc:
 
