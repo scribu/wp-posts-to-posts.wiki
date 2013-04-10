@@ -3,19 +3,11 @@ Welcome to the [Posts 2 Posts](http://wordpress.org/extend/plugins/posts-to-post
 Defining connection types:
 
 1. [[Basic usage]]
-1. [[Shortcodes]]
 1. [[Reciprocal connections]]
 1. [[Connection information]]
 1. [[Duplicate connections and cardinality]]
 1. [[Connection ordering]]
 1. [[Posts 2 Users]]
-
-Utilities:
-
-* [[Troubleshooting]]
-* [[Related posts]] - get other posts connected to a certain post
-* [[Checking specific connections]] - check if two posts are connected
-* [[Creating connections programmatically]]
 
 Admin UI:
 
@@ -24,7 +16,16 @@ Admin UI:
 1. [[Admin column display]]
 1. [[Admin dropdown display]]
 
-Extensibility:
+Using:
+
+* [[Troubleshooting]]
+* [[Capabilities]]
+* [[Shortcodes]]
+* [[Related posts]] - get other posts connected to a certain post
+* [[Checking specific connections]] - check if two posts are connected
+* [[Creating connections programmatically]]
+
+Extending:
 
 1. [[Actions and filters]]
 1. [[Admin box filters]]
@@ -42,7 +43,6 @@ Architecture:
 
 * [[Data organization]]
 * [[Class diagrams]]
-* [[Capabilities]]
 
 Misc:
 
