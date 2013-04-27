@@ -3,7 +3,9 @@ When [[registering a connection type|Basic usage]], you can control if and where
 ```php
 <?php
 p2p_register_connection_type( array(
-  ...
+  'name' => 'my_connection_type',
+  'from' => 'page',
+  'to' => 'user',
   'admin_box' => array(
     'show' => 'any',
     'context' => 'side'
