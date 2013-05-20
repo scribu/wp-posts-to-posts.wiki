@@ -75,7 +75,7 @@ Example: Display a custom field value after each candidate's title.
 
 ```php
 <?php
-function append_date_to_candidate_title( $title, $ctype, $post ) {
+function append_date_to_candidate_title( $title, $post, $ctype ) {
 	if ( 'posts_to_pages' == $ctype->name && 'page' == $post->post_type ) {
 		$title .= " (" . $post->_wp_page_template . ")";
 	}
