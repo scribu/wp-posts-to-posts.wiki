@@ -23,7 +23,7 @@ Called before querying for posts that are already connected to the current post.
 
 Called before querying for posts that the user can connect to the current post.
 
-Example: Ordering pages alphabetically
+Example 1: Ordering pages alphabetically
 
 Given the ['posts_to_pages'](https://github.com/scribu/wp-posts-to-posts/wiki/Basic-usage) connection type,
 say you want to display the candidate pages alphabetically instead of chronologically when creating connections.
@@ -45,6 +45,25 @@ add_filter( 'p2p_connectable_args', 'order_pages_by_title', 10, 3 );
 ```
 
 Note that, since we check the direction, only pages will be affected by this change.
+
+
+Example 2: Increasing the number of results per page
+
+Posts-to-posts uses a custom query arg to determine how many results to show per page: `p2p:per_page`. To increase this from the default of `5` you can use a custom filter.
+
+```php
+<?php
+function connectable_results_per_page( $args, $ctype, $post_id ) {
+    $args['p2p:per_page'] = 5;
+
+    return $args;
+}
+
+add_filter( 'p2p_connectable_args', 'connectable_results_per_page', 10, 3 );
+```
+Note: Because we did not check the connection type, this would affect all admin boxes.
+
+
 
 ### p2p_new_post_args
 
