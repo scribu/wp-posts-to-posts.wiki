@@ -7,6 +7,7 @@ Posts-to-posts:
 * [CPT-onomies](http://wordpress.org/extend/plugins/cpt-onomies/)
 * [Custom Post Types Relationships](http://wordpress.org/extend/plugins/custom-post-types-relationships-cptr/screenshots/)
 * [Related Items](http://wordpress.org/extend/plugins/related-items/)
+* [Pods](http://wordpress.org/extend/plugins/pods/) (any to any)
 
 Posts-to-users:
 
