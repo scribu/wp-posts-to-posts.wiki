@@ -31,8 +31,8 @@ p2p_register_connection_type( array(
 			'values' => array( 
                                 'green'=>__('Green','my-textdomain'), 
                                 'yellow'=>__('Yellow','my-textdomain'), 
-                                'blue'=>=>__('Blue','my-textdomain'), 
-                                'white'=>=>__('White','my-textdomain') ),
+                                'blue'=>__('Blue','my-textdomain'), 
+                                'white'=>__('White','my-textdomain') ),
 			'default' => 'blue'
 		),
 	)
