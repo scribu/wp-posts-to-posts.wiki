@@ -28,7 +28,6 @@ Using:
 Extending:
 
 1. [[Actions and filters]]
-1. [[Admin box filters]]
 1. [[JavaScript API]]
 
 API reference:
