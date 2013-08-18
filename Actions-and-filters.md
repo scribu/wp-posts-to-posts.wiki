@@ -1,6 +1,6 @@
 ### p2p_connected_args
 
-Called before querying for posts that are already connected to the current post.
+Called before querying for posts that are already connected to the current post. Useful when you want certain parameters to always be added to a query.
 
 ### p2p_connectable_args
 
