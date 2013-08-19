@@ -84,7 +84,7 @@ add_filter( 'p2p_admin_box_show', 'restrict_p2p_box_display', 10, 3 );
 
 ### p2p_candidate_title
 
-Called when displaying posts or users in the admin metabox.
+Called when displaying posts or users in the admin metabox that could be connected.
 
 Example: Display a custom field value after each candidate's title.
 
@@ -100,6 +100,10 @@ function append_date_to_candidate_title( $title, $post, $ctype ) {
 
 add_filter( 'p2p_candidate_title', 'append_date_to_candidate_title', 10, 3 );
 ```
+
+### p2p_connected_title
+
+Called when displaying posts or users in the admin metabox that are already connected.
 
 ### p2p_created_connection
 
