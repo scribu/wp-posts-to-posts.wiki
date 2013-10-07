@@ -34,13 +34,13 @@ In the following examples, we're going to use a special function called [get_que
 
 There's a related function called `get_queried_object_id()`, which returns only the ID of the object, but uses the same logic as described above.
 
-### Displaying connected pages
+### Displaying connected pages/posts
 
 Now, you will probably want to display these connections somewhere.
 
 On a single post archive, we can use the `get_queried_object()` function to retrieve the current post being displayed.
 
-The next block of code will display a list of pages that are connected *from* the current post. Add it to your theme's `single.php` file:
+The next block of code will display a list of pages that are connected *from* the current post:
 
 ```php
 <?php
@@ -69,8 +69,6 @@ endif;
 ?>
 ```
 
-### Displaying connected posts
-
 We can also do the opposite: display posts that connect *to* the current page. The code is exactly the same, except it goes into a different file:
 
 ```diff
@@ -81,7 +79,7 @@ We can also do the opposite: display posts that connect *to* the current page. T
 + <h3>Related posts:</h3>
 ```
 
-### Using get_posts()
+### Using `get_posts()`
 
 The above methods can be applied using the `get_posts()` function, with one extra argument - setting 'suppress_filters' to false. Example:
 
