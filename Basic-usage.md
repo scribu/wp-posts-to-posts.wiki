@@ -71,36 +71,15 @@ endif;
 
 ### Displaying connected posts
 
-We can also do the opposite: display posts that connect *to* the current page. The following code goes in your theme's `page.php` file:
+We can also do the opposite: display posts that connect *to* the current page. The code is exactly the same, except it goes into a different file:
 
-```php
-<?php
-// Find connected posts
-$connected = new WP_Query( array(
-  'connected_type' => 'posts_to_pages',
-  'connected_items' => get_queried_object(),
-  'nopaging' => true,
-) );
+```diff
+- // In single.php
++ // In page.php
 
-// Display connected posts
-if ( $connected->have_posts() ) :
-?>
-<h3>Related posts:</h3>
-<ul>
-<?php while ( $connected->have_posts() ) : $connected->the_post(); ?>
-	<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
-<?php endwhile; ?>
-</ul>
-
-<?php 
-// Prevent weirdness
-wp_reset_postdata();
-
-endif;
-?>
+- <h3>Related pages:</h3>
++ <h3>Related posts:</h3>
 ```
-
-You can see the code is almost identical. The only difference is that we replaced 'Related pages' with 'Related posts'.
 
 ### Using get_posts()
 
