@@ -18,12 +18,12 @@ Admin UI:
 
 Using:
 
-* [[Troubleshooting]]
 * [[Capabilities]]
 * [[Shortcodes]]
 * [[Related posts]] - get other posts connected to a certain post
-* [[Checking specific connections]] - check if two posts are connected
 * [[Creating connections programmatically]]
+* [[Checking specific connections]] - check if two posts are connected
+* [[Troubleshooting]]
 
 Extending:
 
