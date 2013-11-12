@@ -46,7 +46,4 @@ Architecture:
 Misc:
 
 * [P2P-Core](https://github.com/AppThemes/wp-posts-to-posts-core) - core API for bundling with themes
-* [P2P UI](https://github.com/adammichaelwood/p2p_ui) - GUI for creating connection types
-* [P2P-WPML](https://github.com/cubica/p2p-wpml) - integration with WPML
-* [P2P Slides](http://wordpress.org/extend/plugins/p2p-slides/)
-* [Wp App Studio](http://emarketdesign.com/fully-integrated-wordpress-based-solutions/wp-app-studio/) - a SaaS based plugin that fully implements P2P.
+* [[Integrations]] - third-party tools that use or integrate with P2P
