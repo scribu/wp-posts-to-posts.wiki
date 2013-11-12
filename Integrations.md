@@ -5,7 +5,7 @@ Below is a list of tools that use or enhance P2P in some way:
 * [P2P UI](https://github.com/adammichaelwood/p2p_ui) - GUI for creating connection types
 * [P2P-WPML](https://github.com/cubica/p2p-wpml) - integration with WPML
 
-### Plugins/services that depend on P2P
+### Plugins that depend on P2P
 
 * [P2P Slides](http://wordpress.org/extend/plugins/p2p-slides/)
 * [funkedgeek/FaveIt](https://github.com/funkedgeek/FaveIt)
