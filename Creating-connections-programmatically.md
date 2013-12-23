@@ -31,3 +31,5 @@ p2p_create_connection( 'YOUR_CONNECTION_TYPE', array(
 ```
 
 "low-level" means that it _does not enforce_ any logic checks; it doesn't even check if the connection type is registered. Use with caution.
+
+Also see [[Connection metadata]].
