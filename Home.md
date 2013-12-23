@@ -4,7 +4,7 @@ Defining connection types:
 
 1. [[Basic usage]]
 1. [[Reciprocal connections]]
-1. [[Connection information]]
+1. [[Connection metadata]]
 1. [[Duplicate connections and cardinality]]
 1. [[Connection ordering]]
 1. [[Posts 2 Users]]
@@ -37,7 +37,6 @@ API reference:
 * [[p2p_distribute_connected()|p2p_distribute_connected]]
 * [[get_adjacent_items()|Get-adjacent-items]]
 * [[each_connected()|each_connected]]
-* [[Connection metadata]]
 
 Architecture:
 
