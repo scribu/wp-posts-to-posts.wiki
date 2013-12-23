@@ -102,10 +102,6 @@ endwhile;
 
 You might notice that `p2p_get_meta()` looks very similar to the [[get_post_meta()|http://codex.wordpress.org/Function_Reference/get_post_meta]] function. The only difference is that, instead of a post id, you're using a connection id.
 
-### Updating connection information
-
-You can use `p2p_add_meta()`, `p2p_update_meta()` and `p2p_delete_meta()`.
-
 ### Querying connections by their fields
 
 Finally, it's also possible to filter connections depending on what metadata they have.
@@ -138,3 +134,7 @@ $connected = new WP_Query( array(
 ```
 
 This will get all connections which have the 'numeric' field value higher than 5.
+
+### Updating connection information
+
+You can use `p2p_add_meta()`, `p2p_update_meta()` and `p2p_delete_meta()`.
