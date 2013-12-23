@@ -37,6 +37,7 @@ API reference:
 * [[p2p_distribute_connected()|p2p_distribute_connected]]
 * [[get_adjacent_items()|Get-adjacent-items]]
 * [[each_connected()|each_connected]]
+* [[Connection metadata]]
 
 Architecture:
 
