@@ -92,9 +92,9 @@ while( $connected->have_posts() ) : $connected->the_post();
 
 	// Display count and type
 	echo '<br>';
-	echo 'Count: ' . p2p_get_meta( $post->p2p_id, 'count', true );
+	echo 'Count: ' . p2p_get_meta( get_post()->p2p_id, 'count', true );
 	echo '<br>';
-	echo 'Type: ' . p2p_get_meta( $post->p2p_id, 'type', true );
+	echo 'Type: ' . p2p_get_meta( get_post()->p2p_id, 'type', true );
 
 	echo '</li>';
 endwhile;
