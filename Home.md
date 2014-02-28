@@ -8,6 +8,7 @@ Defining connection types:
 1. [[Duplicate connections and cardinality]]
 1. [[Connection ordering]]
 1. [[Posts 2 Users]]
+1. [[Users 2 Users]]
 
 Admin UI:
 
