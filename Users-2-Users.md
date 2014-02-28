@@ -7,7 +7,7 @@ p2p_register_connection_type( array(
         'to' => 'user',
 		'fields' => array( // this creates extra meta fields that can be added to a connection - use to distinguish between connections by meta
 					'role' => array(
-						'type' => 'text',
+					'type' => 'text',
 					),
 		)
     ) );
@@ -30,7 +30,7 @@ To display information:
 $user = 1;
 $user_query = new WP_User_Query( array(
         'connected_type' => 'user_to_user',
-	'connected_items' => $user,
+        'connected_items' => $user,
 ) );
 
 // User Loop
