@@ -2,7 +2,7 @@ To set-up a connection type:
 
 ```php
 p2p_register_connection_type( array(
-        'name' => 'user_to_office',
+        'name' => 'user_to_user', // you can use any name here
         'from' => 'user',
         'to' => 'user',
 		'fields' => array( // this creates extra meta fields that can be added to a connection - use to distinguish between connections by meta
@@ -19,8 +19,8 @@ Then to make a connection:
 // Create connection
 $from = 1; // user ID
 $to = 2; // user ID
-p2p_type( 'user_to_office' )->connect( $from, $to, array(
-    'role' => 'KING!'
+p2p_type( 'user_to_user' )->connect( $from, $to, array(
+    'role' => 'Friend'
 ) );
 ```
 
@@ -29,7 +29,7 @@ To display information:
 ```php
 $user = 1;
 $user_query = new WP_User_Query( array(
-        'connected_type' => 'user_to_office',
+        'connected_type' => 'user_to_user',
 	'connected_items' => $user,
 ) );
 
