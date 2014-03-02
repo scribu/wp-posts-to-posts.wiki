@@ -7,7 +7,7 @@ p2p_register_connection_type( array(
         'to' => 'user',
 		'fields' => array( // this creates extra meta fields that can be added to a connection - use to distinguish between connections by meta
 					'role' => array(
-					'type' => 'text',
+					    'type' => 'text',
 					),
 		)
     ) );
