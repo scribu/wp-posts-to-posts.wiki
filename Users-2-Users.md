@@ -27,7 +27,9 @@ p2p_type( 'user_to_user' )->connect( $from, $to, array(
 To display information:
 
 ```php
-$user = 1;
+$user = 1; // set $user ID
+
+// query gets all users connected to $user
 $user_query = new WP_User_Query( array(
         'connected_type' => 'user_to_user',
         'connected_items' => $user,
