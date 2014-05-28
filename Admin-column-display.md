@@ -2,7 +2,7 @@ Below are examples of values you can pass when [[registering a connection type|B
 
 ### Enabling admin columns
 
-```
+```php
 p2p_register_connection_type( array(
   ...
   'admin_column' => 'any'
@@ -22,7 +22,7 @@ Possible values:
 
 By default, the column headers will use the title you specify for the connection. You can however change it:
 
-```
+```php
 p2p_register_connection_type( array(
   ...
   'from' => 'actor',
