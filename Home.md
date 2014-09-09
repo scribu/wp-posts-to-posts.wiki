@@ -46,5 +46,5 @@ Architecture:
 
 Misc:
 
-* [P2P-Core](https://github.com/AppThemes/wp-posts-to-posts-core) - core API for bundling with themes
+* [lib-posts-to-posts](https://github.com/scribu/wp-lib-posts-to-posts) - core API for bundling with themes
 * [[Integrations]] - third-party tools that use or integrate with P2P
