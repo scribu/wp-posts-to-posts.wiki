@@ -82,6 +82,10 @@ function restrict_p2p_box_display( $show, $ctype, $post ) {
 add_filter( 'p2p_admin_box_show', 'restrict_p2p_box_display', 10, 3 );
 ```
 
+### p2p_{post,user}_admin_column_link
+
+Example: https://github.com/scribu/wp-posts-to-posts/pull/477#issuecomment-107669604
+
 ### p2p_candidate_title
 
 Called when displaying posts or users in the admin metabox that could be connected.
