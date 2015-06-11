@@ -5,7 +5,7 @@ Here's some code to get you started:
 ```php
 <?php
 
-add_action( 'init', 'init_my_connection_type', 100 );
+add_action( 'p2p_init', 'init_my_connection_type', 100 );
 add_action( 'add_meta_boxes', 'register_my_meta_box' );
 
 function init_my_connection_type() {
