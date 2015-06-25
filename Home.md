@@ -46,5 +46,5 @@ Architecture:
 
 Misc:
 
-* [lib-posts-to-posts](https://github.com/scribu/wp-lib-posts-to-posts) - core API for bundling with themes
+* [lib-posts-to-posts](https://github.com/scribu/wp-lib-posts-to-posts) - core API for bundling with themes or other plugins
 * [[Integrations]] - third-party tools that use or integrate with P2P
