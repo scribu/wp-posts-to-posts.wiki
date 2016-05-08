@@ -1,4 +1,4 @@
-Relationships are stored in two custom database tables.
+Relationship data is stored in two custom database tables.
 
 Current schema:
 
