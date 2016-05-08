@@ -1,3 +1,5 @@
+Relationships are stored in two custom database tables.
+
 Current schema:
 
 ```
