@@ -18,6 +18,8 @@ wp_p2pmeta:
   - meta_value
 ```
 
+## Ancient History
+
 The plugin data organization went through several iterations:
 
 ### Iteration 1 (custom fields)
