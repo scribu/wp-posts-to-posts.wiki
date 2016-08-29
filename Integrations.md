@@ -8,6 +8,7 @@ Below is a list of tools that use or enhance P2P in some way:
 
 ### Plugins that depend on P2P
 
+* [Restful P2P](https://github.com/JiveDig/restful-p2p)
 * [P2P Slides](http://wordpress.org/extend/plugins/p2p-slides/)
 * [FaveIt](https://github.com/funkedgeek/FaveIt)
 
